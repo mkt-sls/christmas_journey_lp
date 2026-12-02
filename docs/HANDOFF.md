@@ -52,6 +52,7 @@ The 2026-11-19 / 11-20 table is in git history: `git show 93dd51c:docs/HANDOFF.m
 | `4703050` | Poland (PL, PLN) added: client's PL tab + `plClientFixes()`, agency `PL_UI`, pl-PL dates, `pl.svg`, "pl" browsers -> PL. Checks on PL: `check-texts` 320/390/1366 0 failures, `check-headline` ALL PASS, `check-label-centre` 360 = EN_GBP |
 | `b8eb5c2` | Owner decisions on PL: same games as every market, the PL interface is ours, same links as every geo |
 | `cf25fb1` | `import-links.mjs` parses the links sheet's PLN column (1560 values, 0 differences); PLN point closed; links-diff header fixed (it printed the template text) |
+| 2026-12-02 | Campaign title "JACKPOT <Christmas>" on every market (owner 2026-12-02): EN JACKPOT CHRISTMAS, RU JACKPOT РОЖДЕСТВО, BG JACKPOT КОЛЕДА, DE JACKPOT WEIHNACHTEN, DA/SV/NO JACKPOT JUL, NL JACKPOT KERST, IT JACKPOT NATALE, FR_CA JACKPOT NOËL, PL JACKPOT ŚWIĘTA, TR JACKPOT NOEL; Moldova untouched (off). `campaign_ended` rewritten ("celebrating" instead of "travelling"). `index.html` title = JACKPOT CHRISTMAS. Import overrides: `CAMPAIGN_TITLE` + `CAMPAIGN_ENDED` in `scripts/import-sheet.mjs` (the sheet still has the old names; the import logs the difference). `check-texts` 320/360/390 mobile + 1366: 0 failures; `--ended` 360/390/1366: 0; 320 `--ended` keeps the known route-dot overlap (6 markets, was 9+) |
 
 ## Owner decisions to remember
 - **Poland (PL, PLN) added (owner 2026-11-26: "adaugam polonia limba si currency, tradu tu").** Cards = the client's PL tab (gid

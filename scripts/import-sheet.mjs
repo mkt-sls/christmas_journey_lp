@@ -520,7 +520,7 @@ const PL_UI = {
     brand: 'Jackpot',
     login: 'Zaloguj się',
     campaign_dates: '1–26 GRUDNIA · 26 PREZENTÓW',
-    campaign_title: 'Świąteczna podróż',
+    campaign_title: 'JACKPOT ŚWIĘTA',
     subtitle: 'Podążaj za Świętym Mikołajem przez zaśnieżoną angielską wioskę. Każdego dnia odblokowuje się nowy prezent: otwórz go i odbierz swój bonus.',
     today: 'DZIŚ',
     '26 DAYS': '26 DNI',
@@ -724,29 +724,53 @@ for (const [k, l, from, to] of UI_DUP_PICKS) {
   }
 }
 
+// Campaign title (key campaign_title: intro h1 + route aria-label). Owner 2026-12-02: "JACKPOT <Christmas>" in caps on every market.
+// The sheet still has the old journey names, so this table is written on every import (like CAMPAIGN_ENDED below). RO_MD (Moldova,
+// switched off) is not in it and keeps its old title.
+const CAMPAIGN_TITLE = {
+  EN: 'JACKPOT CHRISTMAS',
+  RU: 'JACKPOT РОЖДЕСТВО',
+  BG: 'JACKPOT КОЛЕДА',
+  DE: 'JACKPOT WEIHNACHTEN',
+  DA: 'JACKPOT JUL',
+  SV: 'JACKPOT JUL',
+  NO: 'JACKPOT JUL',
+  NL: 'JACKPOT KERST',
+  IT: 'JACKPOT NATALE',
+  FR_CA: 'JACKPOT NOËL',
+  PL: 'JACKPOT ŚWIĘTA',
+  TR: 'JACKPOT NOEL',
+};
+for (const [l, t] of Object.entries(CAMPAIGN_TITLE)) {
+  const sheetText = uiAll[l].strings.campaign_title;
+  if (sheetText && sheetText !== t) log(`${l} campaign_title: the sheet has "${sheetText}"; the owner title "${t}" is used (change CAMPAIGN_TITLE to take the sheet text).`);
+  uiAll[l].strings.campaign_title = t;
+}
+log('OVERRIDE campaign_title written in ' + Object.keys(CAMPAIGN_TITLE).length + ' languages (owner 2026-12-02).');
+
 // "Campaign ended" message (key campaign_ended, shown under the intro title after 26 December). The sheet has no such row.
 // Translated by the agency on 2026-11-20 (owner: "tradu tu", we translate it ourselves). Each language uses the campaign
-// name of its own campaign_title and the same informal "you" as the rest of its page. RU avoids a past-tense verb after
+// name of its own campaign_title (2026-12-02: JACKPOT <Christmas>, no journey wording) and the same informal "you" as the rest of its page. RU avoids a past-tense verb after
 // "ты" (it would force a gender: "путешествовал/а"), hence "Спасибо за компанию в пути!". FR_CA: OQLF, no space before "!".
 // Length matters on phones: the dotted route (.route-wrap, margin-top -20px) is painted over the bottom 20 px of the message
 // box, so the LAST line must be short and centred. A text that fits on one line, or whose last line is long, gets a route dot
 // on its first letters (measured 2026-11-20: "Julresan är slut. Tack för att du reste med oss!" on one line from 365 px,
 // -2.4 px). Check any new wording with: node scripts/check-texts.mjs --widths=<w> --mobile --ended (rule route-over-text).
 const CAMPAIGN_ENDED = {
-  EN: 'The Christmas Journey has ended. Thank you for travelling with us!',
-  RU: 'Рождественское путешествие завершено. Спасибо за компанию в пути!',
-  FR_CA: 'Le Voyage de Noël est terminé. Merci d’avoir voyagé avec nous!',
-  DE: 'Die Weihnachtsreise ist zu Ende. Danke, dass du mit uns gereist bist!',
-  BG: 'Коледното пътешествие приключи. Благодарим ти, че беше с нас!',
-  NL: 'Het Kerstavontuur is afgelopen. Bedankt dat je met ons meereisde!',
+  EN: 'JACKPOT CHRISTMAS has ended. Thank you for celebrating with us!',
+  RU: 'Акция JACKPOT РОЖДЕСТВО завершена. Спасибо за праздник с нами!',
+  FR_CA: 'JACKPOT NOËL est terminé. Merci d’avoir célébré avec nous!',
+  DE: 'JACKPOT WEIHNACHTEN ist zu Ende. Danke, dass du mit uns gefeiert hast!',
+  BG: 'Акцията JACKPOT КОЛЕДА приключи. Благодарим ти за празника!',
+  NL: 'JACKPOT KERST is afgelopen. Bedankt dat je met ons hebt gevierd!',
   RO_MD: 'Călătoria de Crăciun s-a încheiat. Îți mulțumim că ai călătorit cu noi!',
-  TR: 'Noel Yolculuğu sona erdi. Bizimle yolculuk ettiğin için teşekkürler!',
-  NO: 'Julereisen er over. Takk for at du ble med på reisen!',
-  IT: 'Il Viaggio di Natale è terminato. Grazie per aver viaggiato con noi!',
-  DA: 'Juleeventyret er slut. Tak, fordi du var med på rejsen!',
-  SV: 'Julresan är slut. Tack för att du följde med på resan!',
+  TR: 'JACKPOT NOEL sona erdi. Bizimle kutladığın için teşekkürler!',
+  NO: 'JACKPOT JUL er over. Takk for at du feiret med oss!',
+  IT: 'JACKPOT NATALE è terminato. Grazie per aver festeggiato con noi!',
+  DA: 'JACKPOT JUL er slut. Tak, fordi du fejrede jul med os!',
+  SV: 'JACKPOT JUL är slut. Tack för att du firade med oss!',
   // PL: no past-tense verb after "ty" (it would force a gender: "podróżowałeś/aś"), same reason as RU
-  PL: 'Świąteczna podróż dobiegła końca. Dziękujemy za wspólną podróż!',
+  PL: 'Akcja JACKPOT ŚWIĘTA dobiegła końca. Dziękujemy za wspólne święta!',
 };
 for (const l of UI_LANGS) {
   if (!CAMPAIGN_ENDED[l]) throw new Error('CAMPAIGN_ENDED missing for ' + l);
