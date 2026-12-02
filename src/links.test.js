@@ -45,7 +45,7 @@ describe('header logo link', () => {
   it('logo is the jack-pot.cc homepage', () => {
     expect(cfgLinks.logo).toBe(LOGO);
   });
-  it('every market renders the logo with the same URL and new-tab attributes', async () => {
+  it('every market renders the logo with the same URL and no target attribute (same tab)', async () => {
     const { renderHeader } = await import('./render/header.js');
     const { MARKETS } = await import('./market.js');
     expect(MARKETS.length).toBeGreaterThan(0);
@@ -53,8 +53,8 @@ describe('header logo link', () => {
       const html = renderHeader({ ui: { brand: 'JACKPOT' }, market });
       const tag = html.match(/<a class="header__logo"[^>]*>/)?.[0] ?? '';
       expect(tag, market.id).toContain(`href="${LOGO}"`);
-      expect(tag, market.id).toContain('target="_blank"');
-      expect(tag, market.id).toContain('rel="noopener"');
+      expect(tag, market.id).not.toContain('target=');
+      expect(tag, market.id).not.toContain('rel=');
     }
   });
 });
@@ -70,5 +70,21 @@ describe('T&C links', () => {
       expect(linkFor('terms', m)).toBe(TC);
       expect(linkFor('campaignTerms', m)).toBe(TC);
     }
+  });
+});
+
+describe('every outbound link opens in the same tab (owner 2026-12-02)', () => {
+  it('no render module sets target or window.open', () => {
+    const files = import.meta.glob('./render/*.js', { query: '?raw', import: 'default', eager: true });
+    expect(Object.keys(files).length).toBeGreaterThan(3);
+    for (const [name, src] of Object.entries(files)) {
+      expect(src, name).not.toMatch(/target=|_blank|noopener|window\.open/);
+    }
+  });
+  it('legal line link has no target attribute', async () => {
+    const { renderLegal } = await import('./render/legal.js');
+    const html = renderLegal({ ui: { responsible: 'r', campaign_terms: 't' }, market: { id: 'EN_GBP' } });
+    expect(html).toContain('href="https://jack-pot-uk.top/bonus-policy"');
+    expect(html).not.toContain('target=');
   });
 });
