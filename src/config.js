@@ -12,6 +12,7 @@ export const CAMPAIGN = {
 
 export const links = {
   deposit: '#',
+  logo: 'https://jack-pot.cc/', // header logo, opens in a new tab
   terms: 'https://jack-pot-uk.top/bonus-policy', // "Full terms & conditions" on the card
   campaignTerms: 'https://jack-pot-uk.top/bonus-policy', // "Full campaign terms apply" in the legal line
 };

@@ -40,6 +40,25 @@ describe('obfuscated deposit links', () => {
   });
 });
 
+describe('header logo link', () => {
+  const LOGO = 'https://jack-pot.cc/';
+  it('logo is the jack-pot.cc homepage', () => {
+    expect(cfgLinks.logo).toBe(LOGO);
+  });
+  it('every market renders the logo with the same URL and new-tab attributes', async () => {
+    const { renderHeader } = await import('./render/header.js');
+    const { MARKETS } = await import('./market.js');
+    expect(MARKETS.length).toBeGreaterThan(0);
+    for (const market of MARKETS) {
+      const html = renderHeader({ ui: { brand: 'JACKPOT' }, market });
+      const tag = html.match(/<a class="header__logo"[^>]*>/)?.[0] ?? '';
+      expect(tag, market.id).toContain(`href="${LOGO}"`);
+      expect(tag, market.id).toContain('target="_blank"');
+      expect(tag, market.id).toContain('rel="noopener"');
+    }
+  });
+});
+
 describe('T&C links', () => {
   const TC = 'https://jack-pot-uk.top/bonus-policy';
   it('terms and campaignTerms are the bonus-policy URL', () => {
