@@ -14,7 +14,7 @@ Raster = WebP @2x (lossy, with alpha where noted). Vectors = SVG.
 | gift-today-present@2x.webp | cut from gift-today@2x.webp | 236x213 | WebP lossless, alpha | Only the opaque pixels of the red present (convex hull of its red + white pixels, grown 2px), cropped at (197,198) of the 629x659 art. Drawn over the art above the pulse ring so the ring passes behind the present (components.css .gift__front) |
 | gift-expired@2x.webp | 156:2062 | 268x274 | WebP q90, alpha | Grey pedestal + ✕ badge |
 | card-illustration@2x.webp | 156:2160 (image in "Art · gift opening" 156:2108) | 840x624 (420x313 @2x) | WebP q88, alpha (keyed) | Gift + orbit ring + crystal + ornament + chest + candy. Source art is opaque on dark purple; backdrop was keyed to alpha by luminance. Placed in Figma at x=-2,y=-15, 420x313, cropped by the 416x190 header |
-| logo-jackpot.svg | 156:2432 (logo jp) | 106x52 | SVG | Crown (Group 107) + JACKPOT wordmark, both vector, composed at their Figma offsets |
+| logo-jackpot.svg | owner file "Group 111.svg" (winter logo, 2026-12-02) | 108x52 (CSS: 74 mobile, 106 desktop) | SVG | Crown + JACKPOT wordmark vector, plus one embedded 120x75 PNG Santa hat (original raster 4096x2597 shrunk, hat placed by the same rect transform) |
 | route-desktop.svg | 156:2461 | 2110x140 | SVG | Full route, 2080x110 + shadow bleed. Figma position x=-80,y=361 in Route map frame |
 | route-desktop-travelled.svg | 156:2462 | see file | SVG | "Route · travelled" overlay (first half, 1040 wide) |
 | route-mobile.svg | 156:2809 | 181x630 | SVG | Figma position x=90,y=-21 in Route map frame |

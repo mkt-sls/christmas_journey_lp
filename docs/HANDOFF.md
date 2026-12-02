@@ -38,6 +38,7 @@ The 2026-11-19 / 11-20 table is in git history: `git show 93dd51c:docs/HANDOFF.m
 | `7ae2ace` | Step 3 text final (no tracker); handoff uses real commit hashes |
 | `33e413b` | Login target confirmed (later superseded by `8811313`) |
 | `8811313` | Header Login button removed on every market (owner 2026-11-23); `loginLinkFor`, its test and `.btn-outline` CSS gone; the `login` keys in `data/ui/*.json` stay unused |
+| (this commit) | Winter logo with Santa hat (owner file "Group 111.svg", 2026-12-02): vector paths unchanged, embedded 4096x2597 raster shrunk to 120x75 PNG, `logo-jackpot.svg` 3.79 MB -> 32 KB; header.js img 108x52 (CSS sets 74/106 wide, height auto) |
 | `c45c694` | T&C: card "Full terms & conditions" and legal line "Full campaign terms apply" both open https://jack-pot-uk.top/bonus-policy in a new tab on every market; `data/ISSUES.md` open count 0 |
 | `10fd2c1` | `scripts/package.mjs` builds the client delivery `ChristmasJourney.zip` (gitignored) in the `JacPot_TEMPLATE.zip` layout |
 | `39cd462`, `c83910b` | Client zip ignores `?date=` (VITE_CLIENT build, the reader is compiled out); `package.mjs` fails if it comes back; image.jpg uses the Playwright clock |
