@@ -50,12 +50,12 @@
   gap: 8px;
 }
 
-/* mobile (< 1024): logo centred on the full header width, market selector stays on the right (owner 2026-11-23) */
-.page:not([data-layout='desktop']) .header__inner {
+/* every layout: logo centred on the full header width, market selector stays on the right (owner 2026-11-23 mobile, 2026-12-02 desktop too) */
+.header__inner {
   position: relative;
   justify-content: flex-end;
 }
-.page:not([data-layout='desktop']) .header__logo {
+.header__logo {
   position: absolute;
   left: 50%;
   top: 50%;
