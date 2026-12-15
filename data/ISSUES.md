@@ -11,6 +11,7 @@ These were obvious sheet errors. The script corrects them on every import; the s
 - DE step1_body: "1. bis 25." changed to "1. bis 26." (the campaign has 26 days).
 - "Day 7 of 25" type text (key day_of): 25 changed to 26 in 12 language(s): EN, RU, FR_CA, DE, BG, NL, RO_MD, TR, NO, IT, DA, SV.
 - PL cards (client's PL tab): game line "na <game>" added on 17 free-spin days; "DARMOWE SPINY" after 2/3/4 on 6 days; colon added in 156 term rows (label | value layout, "gru."); locked card date set to the card's own day on 26 days (the tab wrote the next day).
+- Day 19 game: "Fruits 'n' Stars Holiday Edition" -> "25 Cookies: Hit the Bonus" in DE, BG, NL, IT, RU, TR, DA, SV, NO, EN_AUD, EN_GBP, EN_USD, EN_CAD, RO_MDL, FR_CA (owner decision 2026-12-15; the sheet still names the old game).
 
 ## 1. Game name spelling differs between markets ("Sweet Bonanza XMas" vs "Xmas") - decided by the owner on 2026-11-20
 

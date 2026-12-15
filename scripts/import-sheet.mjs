@@ -330,9 +330,30 @@ function buildMarketCards(market, uiByLang, tabOverride) {
 // "Xmas" on each import (FR_CA follows, it is built from EN_CAD). Case-sensitive: the promo code "XMASLUCK" is not touched.
 const xmasFixed = new Map(); // market -> days where "XMas" was replaced
 
+// Game changes decided after the sheet was written (owner decision 2026-12-15: "pentru 19 decembrie avem alt joc, 25 Cookies:
+// Hit the Bonus", only the game; spins, promo code, deposits and wagering stay). The sheet still names the old game on that day;
+// the script swaps the name in every market on every import (PL follows: its game line comes from EN_GBP). When the sheet
+// itself names the new game, the override finds nothing to replace and is reported as "already in the sheet".
+const GAME_OVERRIDES = [
+  { day: 19, from: "Fruits 'n' Stars Holiday Edition", to: '25 Cookies: Hit the Bonus', decided: '2026-12-15' },
+];
+const gameOverridden = new Map(); // "day|from" -> Set(markets)
+
 /** Applies explicit known fixes to raw lines before parsing. */
 function applyCardFixes(market, days) {
   for (const d of days) {
+    for (const o of GAME_OVERRIDES) {
+      if (o.day !== d.day) continue;
+      for (const state of ['active', 'expired', 'locked']) {
+        d.raw[state] = d.raw[state].map((l) => {
+          if (!l.includes(o.from)) return l;
+          const k = `${o.day}|${o.from}`;
+          if (!gameOverridden.has(k)) gameOverridden.set(k, new Set());
+          gameOverridden.get(k).add(market.id);
+          return l.replaceAll(o.from, o.to);
+        });
+      }
+    }
     for (const state of ['active', 'expired', 'locked']) {
       d.raw[state] = d.raw[state].map((l) => {
         if (!l.includes('XMas')) return l;
@@ -932,6 +953,11 @@ for (const [day, mm] of gameVariants) {
     const parts = [...mm.entries()].map(([sp, ms]) => `"${sp}" in ${ms.join(', ')}`);
     spellItems.push(`Day ${day}: different game names across markets - ${parts.join(' and ')}.`);
   }
+}
+for (const o of GAME_OVERRIDES) {
+  const ms = gameOverridden.get(`${o.day}|${o.from}`);
+  if (ms) addFix(`Day ${o.day} game: "${o.from}" -> "${o.to}" in ${[...ms].join(', ')} (owner decision ${o.decided}; the sheet still names the old game).`);
+  else log(`Day ${o.day} game override: "${o.from}" not found, nothing replaced (the sheet may already name "${o.to}")`);
 }
 if (xmasFixed.size) {
   const where = [...xmasFixed].map(([m, ds]) => `${m} (day ${[...ds].join(', ')})`);
