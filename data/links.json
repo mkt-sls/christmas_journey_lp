@@ -154,5 +154,53 @@
     "date": "2026-12-26",
     "promo": "SNOWFLAKE",
     "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=SNOWFLAKE"
+  },
+  {
+    "day": 27,
+    "date": "2026-12-27",
+    "promo": "FROSTWIN27",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=FROSTWIN27"
+  },
+  {
+    "day": 28,
+    "date": "2026-12-28",
+    "promo": "NEWGIFT",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=NEWGIFT"
+  },
+  {
+    "day": 29,
+    "date": "2026-12-29",
+    "promo": "SNOWY",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=SNOWY"
+  },
+  {
+    "day": 30,
+    "date": "2026-12-30",
+    "promo": "FROZEN30",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=FROZEN30"
+  },
+  {
+    "day": 31,
+    "date": "2026-12-31",
+    "promo": "FINAL31",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=FINAL31"
+  },
+  {
+    "day": 32,
+    "date": "2027-01-01",
+    "promo": "NY127",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=NY127"
+  },
+  {
+    "day": 33,
+    "date": "2027-01-02",
+    "promo": "JAN2",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=JAN2"
+  },
+  {
+    "day": 34,
+    "date": "2027-01-03",
+    "promo": "FREEZE",
+    "deposit": "https://track.jack-pot.io/?modal=signIn&back=/%3Fmodal=deposit%26promocode=FREEZE"
   }
 ]

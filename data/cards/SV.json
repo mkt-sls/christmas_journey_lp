@@ -1458,6 +1458,454 @@
           "Fullständiga villkor"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Den snötäckta bron",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 6000,
+        "currency": "SEK",
+        "text": "66% UPP TILL 6 000 SEK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 230,
+        "currency": "SEK",
+        "text": "Min. insättning: 230 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 27 dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 27 · 27 DECEMBER",
+          "JULBONUS",
+          "66% UPP TILL 6 000 SEK",
+          "Min. insättning: 230 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 27 dec.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 27 · 27 DECEMBER",
+          "JULBONUS",
+          "66% UPP TILL 6 000 SEK",
+          "Min. insättning: 230 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 27 dec.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 27 · 27 DECEMBER",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 27 december",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 27 dec.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Den frusna sjön",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 7000,
+        "currency": "SEK",
+        "text": "70% UPP TILL 7 000 SEK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 280,
+        "currency": "SEK",
+        "text": "Min. insättning: 280 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 28 dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 28 · 28 DECEMBER",
+          "JULBONUS",
+          "70% UPP TILL 7 000 SEK",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 28 dec.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 28 · 28 DECEMBER",
+          "JULBONUS",
+          "70% UPP TILL 7 000 SEK",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 28 dec.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 28 · 28 DECEMBER",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 28 december",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 28 dec.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Islyktsgränden",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 5000,
+        "currency": "SEK",
+        "text": "80% UPP TILL 5 000 SEK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 350,
+        "currency": "SEK",
+        "text": "Min. insättning: 350 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 29 dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 29 · 29 DECEMBER",
+          "JULBONUS",
+          "80% UPP TILL 5 000 SEK",
+          "Min. insättning: 350 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 29 dec.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 29 · 29 DECEMBER",
+          "JULBONUS",
+          "80% UPP TILL 5 000 SEK",
+          "Min. insättning: 350 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 29 dec.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 29 · 29 DECEMBER",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 29 december",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 29 dec.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Vinterstugan",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 FREESPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 280,
+        "currency": "SEK",
+        "text": "Min. insättning: 280 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 30 dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 30 · 30 DECEMBER",
+          "JUL-FREESPINS",
+          "117 FREESPINS",
+          "i Big Bass Christmas – Frozen Lake",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 30 dec.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 30 · 30 DECEMBER",
+          "JUL-FREESPINS",
+          "117 FREESPINS",
+          "i Big Bass Christmas – Frozen Lake",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 30 dec.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 30 · 30 DECEMBER",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 30 december",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 30 dec.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Fyrverkeritorget",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 4000,
+        "currency": "SEK",
+        "text": "90% UPP TILL 4 000 SEK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 400,
+        "currency": "SEK",
+        "text": "Min. insättning: 400 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 31 dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 31 · 31 DECEMBER",
+          "JULBONUS",
+          "90% UPP TILL 4 000 SEK",
+          "Min. insättning: 400 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 31 dec.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 31 · 31 DECEMBER",
+          "JULBONUS",
+          "90% UPP TILL 4 000 SEK",
+          "Min. insättning: 400 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 31 dec.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 31 · 31 DECEMBER",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 31 december",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 31 dec.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Nyårsporten",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 FREESPINS"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 350,
+        "currency": "SEK",
+        "text": "Min. insättning: 350 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 1 jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 32 · 1 JANUARI",
+          "JUL-FREESPINS",
+          "127 FREESPINS",
+          "i 25 Cookies: Hit the Bonus",
+          "Min. insättning: 350 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 1 jan.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 32 · 1 JANUARI",
+          "JUL-FREESPINS",
+          "127 FREESPINS",
+          "i 25 Cookies: Hit the Bonus",
+          "Min. insättning: 350 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 1 jan.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 32 · 1 JANUARI",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 1 januari",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 1 jan.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Snöflingekaféet",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 7000,
+        "currency": "SEK",
+        "text": "65% UPP TILL 7 000 SEK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 280,
+        "currency": "SEK",
+        "text": "Min. insättning: 280 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 2 jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 33 · 2 JANUARI",
+          "JULBONUS",
+          "65% UPP TILL 7 000 SEK",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 2 jan.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 33 · 2 JANUARI",
+          "JULBONUS",
+          "65% UPP TILL 7 000 SEK",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 2 jan.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 33 · 2 JANUARI",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 2 januari",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 2 jan.",
+          "Fullständiga villkor"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Den frusna hamnen",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 FREESPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 280,
+        "currency": "SEK",
+        "text": "Min. insättning: 280 SEK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsättningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Giltig till: 23:59, 3 jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 34 · 3 JANUARI",
+          "JUL-FREESPINS",
+          "90 FREESPINS",
+          "i Big Bass Christmas – Frozen Lake",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 3 jan.",
+          "SÄTT IN & HÄMTA",
+          "Fullständiga villkor"
+        ],
+        "expired": [
+          "DAG 34 · 3 JANUARI",
+          "JUL-FREESPINS",
+          "90 FREESPINS",
+          "i Big Bass Christmas – Frozen Lake",
+          "Min. insättning: 280 SEK",
+          "Omsättningskrav: x25",
+          "Giltig till: 23:59, 3 jan.",
+          "Gåvan har gått ut",
+          "Fullständiga villkor"
+        ],
+        "locked": [
+          "DAG 34 · 3 JANUARI",
+          "ÖVERRASKNINGSPRESENT",
+          "Öppnas 3 januari",
+          "Kom tillbaka imorgon för att låsa upp presenten!",
+          "Låst · 3 jan.",
+          "Fullständiga villkor"
+        ]
+      }
     }
   ]
 }

@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Einloggen",
-    "campaign_dates": "1.–26. DEZEMBER · 26 GESCHENKE",
+    "campaign_dates": "1. DEZEMBER – 3. JANUAR · 34 GESCHENKE",
     "campaign_title": "JACKPOT WEIHNACHTEN",
     "subtitle": "Begleite den Weihnachtsmann durch ein verschneites englisches Dorf. Jeden Tag wird ein neues Geschenk freigeschaltet – öffne es und sichere dir deinen Bonus.",
     "today": "HEUTE",
@@ -17,7 +17,7 @@
     "unlocks_in": "Freigeschaltet in {time}",
     "how_it_works": "So funktioniert’s",
     "step1_title": "Komm jeden Tag vorbei",
-    "step1_body": "Vom 1. bis 26. Dezember wird täglich ein neuer Ort freigeschaltet.",
+    "step1_body": "Vom 1. Dezember bis 3. Januar wird täglich ein neuer Ort freigeschaltet.",
     "step2_title": "Öffne das Geschenk",
     "step2_body": "Tippe auf das leuchtende Geschenk des Tages, um deinen Bonus zu entdecken.",
     "step3_title": "Einzahlen & sichern",
@@ -74,6 +74,14 @@
     "23": "Tresor des Weihnachtsmanns",
     "24": "Geheimes Zimmer",
     "25": "Geschenkesack",
-    "26": "Jackpot-Truhe"
+    "26": "Jackpot-Truhe",
+    "27": "Verschneite Brücke",
+    "28": "Zugefrorener See",
+    "29": "Eislaternengasse",
+    "30": "Winterhütte",
+    "31": "Feuerwerksplatz",
+    "32": "Neujahrstor",
+    "33": "Schneeflockencafé",
+    "34": "Frostiger Hafen"
   }
 }

@@ -1458,6 +1458,454 @@
           "Fuldstændige vilkår og betingelser"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Den snedækkede bro",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 4500,
+        "currency": "DKK",
+        "text": "66% OP TIL 4 500 DKK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 165,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 165 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 27. dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 27 · 27. DECEMBER",
+          "JULEBONUS",
+          "66% OP TIL 4 500 DKK",
+          "Min. indbetaling: 165 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 27. dec.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 27 · 27. DECEMBER",
+          "JULEBONUS",
+          "66% OP TIL 4 500 DKK",
+          "Min. indbetaling: 165 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 27. dec.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 27 · 27. DECEMBER",
+          "OVERRASKELSESGAVE",
+          "Åbner 27. december",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 27. dec.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Den frosne sø",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 5000,
+        "currency": "DKK",
+        "text": "70% OP TIL 5 000 DKK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 180,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 180 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 28. dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 28 · 28. DECEMBER",
+          "JULEBONUS",
+          "70% OP TIL 5 000 DKK",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 28. dec.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 28 · 28. DECEMBER",
+          "JULEBONUS",
+          "70% OP TIL 5 000 DKK",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 28. dec.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 28 · 28. DECEMBER",
+          "OVERRASKELSESGAVE",
+          "Åbner 28. december",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 28. dec.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Islygtestien",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 3700,
+        "currency": "DKK",
+        "text": "80% OP TIL 3 700 DKK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 225,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 225 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 29. dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 29 · 29. DECEMBER",
+          "JULEBONUS",
+          "80% OP TIL 3 700 DKK",
+          "Min. indbetaling: 225 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 29. dec.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 29 · 29. DECEMBER",
+          "JULEBONUS",
+          "80% OP TIL 3 700 DKK",
+          "Min. indbetaling: 225 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 29. dec.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 29 · 29. DECEMBER",
+          "OVERRASKELSESGAVE",
+          "Åbner 29. december",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 29. dec.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Vinterhytten",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 GRATIS SPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 180,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 180 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 30. dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 30 · 30. DECEMBER",
+          "JULE-FREESPINS",
+          "117 GRATIS SPINS",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 30. dec.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 30 · 30. DECEMBER",
+          "JULE-FREESPINS",
+          "117 GRATIS SPINS",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 30. dec.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 30 · 30. DECEMBER",
+          "OVERRASKELSESGAVE",
+          "Åbner 30. december",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 30. dec.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Fyrværkeripladsen",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 3000,
+        "currency": "DKK",
+        "text": "90% OP TIL 3 000 DKK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 260,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 260 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 31. dec."
+      },
+      "raw": {
+        "active": [
+          "DAG 31 · 31. DECEMBER",
+          "JULEBONUS",
+          "90% OP TIL 3 000 DKK",
+          "Min. indbetaling: 260 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 31. dec.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 31 · 31. DECEMBER",
+          "JULEBONUS",
+          "90% OP TIL 3 000 DKK",
+          "Min. indbetaling: 260 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 31. dec.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 31 · 31. DECEMBER",
+          "OVERRASKELSESGAVE",
+          "Åbner 31. december",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 31. dec.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Nytårsporten",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 GRATIS SPINS"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 225,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 225 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 1. jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 32 · 1. JANUAR",
+          "JULE-FREESPINS",
+          "127 GRATIS SPINS",
+          "på 25 Cookies: Hit the Bonus",
+          "Min. indbetaling: 225 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 1. jan.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 32 · 1. JANUAR",
+          "JULE-FREESPINS",
+          "127 GRATIS SPINS",
+          "på 25 Cookies: Hit the Bonus",
+          "Min. indbetaling: 225 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 1. jan.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 32 · 1. JANUAR",
+          "OVERRASKELSESGAVE",
+          "Åbner 1. januar",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 1. jan.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Snefnugcaféen",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 5000,
+        "currency": "DKK",
+        "text": "65% OP TIL 5 000 DKK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 180,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 180 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 2. jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 33 · 2. JANUAR",
+          "JULEBONUS",
+          "65% OP TIL 5 000 DKK",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 2. jan.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 33 · 2. JANUAR",
+          "JULEBONUS",
+          "65% OP TIL 5 000 DKK",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 2. jan.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 33 · 2. JANUAR",
+          "OVERRASKELSESGAVE",
+          "Åbner 2. januar",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 2. jan.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Den frosne havn",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 GRATIS SPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 180,
+        "currency": "DKK",
+        "text": "Min. indbetaling: 180 DKK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsætningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig indtil: 23:59, 3. jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 34 · 3. JANUAR",
+          "JULE-FREESPINS",
+          "90 GRATIS SPINS",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 3. jan.",
+          "INDBETAL & HENT",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "expired": [
+          "DAG 34 · 3. JANUAR",
+          "JULE-FREESPINS",
+          "90 GRATIS SPINS",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. indbetaling: 180 DKK",
+          "Omsætningskrav: x25",
+          "Gyldig indtil: 23:59, 3. jan.",
+          "Gaven er udløbet",
+          "Fuldstændige vilkår og betingelser"
+        ],
+        "locked": [
+          "DAG 34 · 3. JANUAR",
+          "OVERRASKELSESGAVE",
+          "Åbner 3. januar",
+          "Kom tilbage i morgen for at åbne gaven!",
+          "Låst · 3. jan.",
+          "Fuldstændige vilkår og betingelser"
+        ]
+      }
     }
   ]
 }

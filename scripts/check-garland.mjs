@@ -11,7 +11,7 @@
 // resizes to the second, waits, and compares the garland SVG with the card: width and height must equal the card's
 // offsetWidth / offsetHeight + 2 * pad (pad = the --gp the garland was drawn with). One row per case, PASS or FAIL.
 // Any uncaught page error during load or resize also FAILs the row: crossing 1024px once ran fitStage with the old layout's
-// Santa slot and threw in santaAngle (Dec 26, 2026-11-26). `--dates all` runs every date from 2026-11-30 to 2026-12-28.
+// Santa slot and threw in santaAngle (Dec 26, 2026-11-26). `--dates all` runs every date from 2026-11-30 to 2027-01-05.
 // Playwright is not a project dependency: PLAYWRIGHT_MODULE / CHROME as in scripts/check-santa.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -38,7 +38,7 @@ try {
 
 const args = process.argv.slice(2);
 const arg = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
-const ALL_DATES = Array.from({ length: 29 }, (_, i) => new Date(Date.UTC(2026, 10, 30 + i)).toISOString().slice(0, 10));
+const ALL_DATES = Array.from({ length: 37 }, (_, i) => new Date(Date.UTC(2026, 10, 30 + i)).toISOString().slice(0, 10));
 const DATES = arg('--dates', '2026-12-01,2026-12-07,2026-12-26') === 'all' ? ALL_DATES : arg('--dates', '2026-12-01,2026-12-07,2026-12-26').split(',');
 // narrow load then widen (the reported bug), wide load then narrow, desktop <-> mobile, and plain loads (same size twice)
 const STEPS = arg('--steps', '60x900:565x1000,200x600:390x844,390x844:1440x900,1440x900:390x844,1440x900:1024x768,390x844:390x844,1440x900:1440x900')
@@ -76,7 +76,7 @@ try {
       await page.waitForTimeout(600);
       const rows = await measure(page);
       const bad = rows.filter((r) => !r.got || r.got[0] !== r.want[0] || r.got[1] !== r.want[1]);
-      const ended = date < '2026-12-01' || date > '2026-12-26'; // campaign not running: no today card, no garland
+      const ended = date < '2026-12-01' || date > '2027-01-03'; // campaign not running: no today card, no garland
       const ok = (ended || rows.length > 0) && bad.length === 0 && errors.length === 0;
       if (!ok) fails++;
       let detail = rows.length ? rows.map((r) => `svg ${r.got?.join('x')} card+pad ${r.want.join('x')}`).join('; ') : ended ? 'campaign not running, no garland (expected)' : 'no garland on the page';

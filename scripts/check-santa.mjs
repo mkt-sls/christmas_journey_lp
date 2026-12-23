@@ -57,7 +57,7 @@ const BOARD_PX = {
 
 const args = process.argv.slice(2);
 const arg = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
-const ALL_DATES = ['2026-11-25', ...Array.from({ length: 26 }, (_, i) => `2026-12-${String(i + 1).padStart(2, '0')}`), '2026-12-28'];
+const ALL_DATES = ['2026-11-25', ...Array.from({ length: 34 }, (_, i) => new Date(Date.UTC(2026, 11, i + 1)).toISOString().slice(0, 10)), '2027-01-05'];
 const DATES = arg('--dates', ALL_DATES.join(',')).split(',');
 const SWEEP = args.includes('--sweep');
 const FAILS_ONLY = args.includes('--fails-only');

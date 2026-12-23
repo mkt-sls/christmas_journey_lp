@@ -1458,6 +1458,454 @@
           "Full terms & conditions"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Snowy Bridge",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 600,
+        "currency": "USD",
+        "text": "66% UP TO 600 USD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 22,
+        "currency": "USD",
+        "text": "Min. deposit: 22 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 27 Dec"
+      },
+      "raw": {
+        "active": [
+          "DAY 27 · 27 DECEMBER",
+          "CHRISTMAS BONUS",
+          "66% UP TO 600 USD",
+          "Min. deposit: 22 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 27 Dec",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 27 · 27 DECEMBER",
+          "CHRISTMAS BONUS",
+          "66% UP TO 600 USD",
+          "Min. deposit: 22 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 27 Dec",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 27 · 27 DECEMBER",
+          "SURPRISE GIFT",
+          "Opens 27 December",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 27 Dec",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Frozen Lake",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 650,
+        "currency": "USD",
+        "text": "70% UP TO 650 USD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "USD",
+        "text": "Min. deposit: 25 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 28 Dec"
+      },
+      "raw": {
+        "active": [
+          "DAY 28 · 28 DECEMBER",
+          "CHRISTMAS BONUS",
+          "70% UP TO 650 USD",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 28 Dec",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 28 · 28 DECEMBER",
+          "CHRISTMAS BONUS",
+          "70% UP TO 650 USD",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 28 Dec",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 28 · 28 DECEMBER",
+          "SURPRISE GIFT",
+          "Opens 28 December",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 28 Dec",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Ice Lantern Lane",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 500,
+        "currency": "USD",
+        "text": "80% UP TO 500 USD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 30,
+        "currency": "USD",
+        "text": "Min. deposit: 30 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 29 Dec"
+      },
+      "raw": {
+        "active": [
+          "DAY 29 · 29 DECEMBER",
+          "CHRISTMAS BONUS",
+          "80% UP TO 500 USD",
+          "Min. deposit: 30 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 29 Dec",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 29 · 29 DECEMBER",
+          "CHRISTMAS BONUS",
+          "80% UP TO 500 USD",
+          "Min. deposit: 30 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 29 Dec",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 29 · 29 DECEMBER",
+          "SURPRISE GIFT",
+          "Opens 29 December",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 29 Dec",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Winter Lodge",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 FREE SPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "USD",
+        "text": "Min. deposit: 25 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 30 Dec"
+      },
+      "raw": {
+        "active": [
+          "DAY 30 · 30 DECEMBER",
+          "CHRISTMAS FREE SPINS",
+          "117 FREE SPINS",
+          "on Big Bass Christmas – Frozen Lake",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 30 Dec",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 30 · 30 DECEMBER",
+          "CHRISTMAS FREE SPINS",
+          "117 FREE SPINS",
+          "on Big Bass Christmas – Frozen Lake",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 30 Dec",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 30 · 30 DECEMBER",
+          "SURPRISE GIFT",
+          "Opens 30 December",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 30 Dec",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Fireworks Square",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 400,
+        "currency": "USD",
+        "text": "90% UP TO 400 USD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 35,
+        "currency": "USD",
+        "text": "Min. deposit: 35 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 31 Dec"
+      },
+      "raw": {
+        "active": [
+          "DAY 31 · 31 DECEMBER",
+          "CHRISTMAS BONUS",
+          "90% UP TO 400 USD",
+          "Min. deposit: 35 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 31 Dec",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 31 · 31 DECEMBER",
+          "CHRISTMAS BONUS",
+          "90% UP TO 400 USD",
+          "Min. deposit: 35 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 31 Dec",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 31 · 31 DECEMBER",
+          "SURPRISE GIFT",
+          "Opens 31 December",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 31 Dec",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "New Year’s Gate",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 FREE SPINS"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 30,
+        "currency": "USD",
+        "text": "Min. deposit: 30 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 1 Jan"
+      },
+      "raw": {
+        "active": [
+          "DAY 32 · 1 JANUARY",
+          "CHRISTMAS FREE SPINS",
+          "127 FREE SPINS",
+          "on 25 Cookies: Hit the Bonus",
+          "Min. deposit: 30 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 1 Jan",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 32 · 1 JANUARY",
+          "CHRISTMAS FREE SPINS",
+          "127 FREE SPINS",
+          "on 25 Cookies: Hit the Bonus",
+          "Min. deposit: 30 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 1 Jan",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 32 · 1 JANUARY",
+          "SURPRISE GIFT",
+          "Opens 1 January",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 1 Jan",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Snowflake Café",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 650,
+        "currency": "USD",
+        "text": "65% UP TO 650 USD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "USD",
+        "text": "Min. deposit: 25 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 2 Jan"
+      },
+      "raw": {
+        "active": [
+          "DAY 33 · 2 JANUARY",
+          "CHRISTMAS BONUS",
+          "65% UP TO 650 USD",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 2 Jan",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 33 · 2 JANUARY",
+          "CHRISTMAS BONUS",
+          "65% UP TO 650 USD",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 2 Jan",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 33 · 2 JANUARY",
+          "SURPRISE GIFT",
+          "Opens 2 January",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 2 Jan",
+          "Full terms & conditions"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Frosty Harbour",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 FREE SPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "USD",
+        "text": "Min. deposit: 25 USD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wagering: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valid until: 23:59, 3 Jan"
+      },
+      "raw": {
+        "active": [
+          "DAY 34 · 3 JANUARY",
+          "CHRISTMAS FREE SPINS",
+          "90 FREE SPINS",
+          "on Big Bass Christmas – Frozen Lake",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 3 Jan",
+          "Deposit & Claim",
+          "Full terms & conditions"
+        ],
+        "expired": [
+          "DAY 34 · 3 JANUARY",
+          "CHRISTMAS FREE SPINS",
+          "90 FREE SPINS",
+          "on Big Bass Christmas – Frozen Lake",
+          "Min. deposit: 25 USD",
+          "Wagering: x25",
+          "Valid until: 23:59, 3 Jan",
+          "Gift expired",
+          "Full terms & conditions"
+        ],
+        "locked": [
+          "DAY 34 · 3 JANUARY",
+          "SURPRISE GIFT",
+          "Opens 3 January",
+          "Come back tomorrow to unlock this gift",
+          "Locked · 3 Jan",
+          "Full terms & conditions"
+        ]
+      }
     }
   ]
 }

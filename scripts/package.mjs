@@ -66,7 +66,8 @@ for (const f of walk(DIST)) {
 // DECEMBER and HOLIDAY are also ordinary copy in the card texts ("1-26 DECEMBER", "holiday"), so they cannot be hidden;
 // their deposit link still carries 'promocode=' and the tracking host, which are checked for every file.
 const CODES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/links.json'), 'utf8')).map((l) => l.promo);
-const COPY_WORDS = new Set(['DECEMBER', 'HOLIDAY']);
+// SNOWY ("snowy English village") and FREEZE (Object.freeze) are ordinary words too.
+const COPY_WORDS = new Set(['DECEMBER', 'HOLIDAY', 'SNOWY', 'FREEZE']);
 const NEEDLES = ['promocode', 'track.jack-pot.io', 'gambleaware', ...CODES.filter((c) => !COPY_WORDS.has(c))];
 for (const f of walk(DIST)) {
   if (/.(webp|png|jpg|woff2)$/i.test(f)) continue;

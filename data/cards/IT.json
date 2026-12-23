@@ -1458,6 +1458,454 @@
           "Termini e condizioni completi"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Ponte innevato",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 600,
+        "currency": "EUR",
+        "text": "66% FINO A 600 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 22,
+        "currency": "EUR",
+        "text": "Deposito min.: 22 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 27 dic., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 27 · 27 DICEMBRE",
+          "BONUS DI NATALE",
+          "66% FINO A 600 €",
+          "Deposito min.: 22 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 27 dic., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 27 · 27 DICEMBRE",
+          "BONUS DI NATALE",
+          "66% FINO A 600 €",
+          "Deposito min.: 22 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 27 dic.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 27 · 27 DICEMBRE",
+          "REGALO A SORPRESA",
+          "Si sblocca il 27 dicembre",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 27 dic.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Lago ghiacciato",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 650,
+        "currency": "EUR",
+        "text": "70% FINO A 650 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Deposito min.: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 28 dic., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 28 · 28 DICEMBRE",
+          "BONUS DI NATALE",
+          "70% FINO A 650 €",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 28 dic., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 28 · 28 DICEMBRE",
+          "BONUS DI NATALE",
+          "70% FINO A 650 €",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 28 dic.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 28 · 28 DICEMBRE",
+          "REGALO A SORPRESA",
+          "Si sblocca il 28 dicembre",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 28 dic.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Viale delle lanterne di ghiaccio",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 500,
+        "currency": "EUR",
+        "text": "80% FINO A 500 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 30,
+        "currency": "EUR",
+        "text": "Deposito min.: 30 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 29 dic., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 29 · 29 DICEMBRE",
+          "BONUS DI NATALE",
+          "80% FINO A 500 €",
+          "Deposito min.: 30 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 29 dic., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 29 · 29 DICEMBRE",
+          "BONUS DI NATALE",
+          "80% FINO A 500 €",
+          "Deposito min.: 30 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 29 dic.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 29 · 29 DICEMBRE",
+          "REGALO A SORPRESA",
+          "Si sblocca il 29 dicembre",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 29 dic.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Rifugio invernale",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 GIRI GRATIS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Deposito min.: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 30 dic., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 30 · 30 DICEMBRE",
+          "GIRI GRATIS DI NATALE",
+          "117 GIRI GRATIS",
+          "su Big Bass Christmas – Frozen Lake",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 30 dic., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 30 · 30 DICEMBRE",
+          "GIRI GRATIS DI NATALE",
+          "117 GIRI GRATIS",
+          "su Big Bass Christmas – Frozen Lake",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 30 dic.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 30 · 30 DICEMBRE",
+          "REGALO A SORPRESA",
+          "Si sblocca il 30 dicembre",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 30 dic.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Piazza dei fuochi d’artificio",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 400,
+        "currency": "EUR",
+        "text": "90% FINO A 400 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 35,
+        "currency": "EUR",
+        "text": "Deposito min.: 35 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 31 dic., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 31 · 31 DICEMBRE",
+          "BONUS DI NATALE",
+          "90% FINO A 400 €",
+          "Deposito min.: 35 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 31 dic., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 31 · 31 DICEMBRE",
+          "BONUS DI NATALE",
+          "90% FINO A 400 €",
+          "Deposito min.: 35 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 31 dic.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 31 · 31 DICEMBRE",
+          "REGALO A SORPRESA",
+          "Si sblocca il 31 dicembre",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 31 dic.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Porta di Capodanno",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 GIRI GRATIS"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 30,
+        "currency": "EUR",
+        "text": "Deposito min.: 30 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 1 gen., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 32 · 1 GENNAIO",
+          "GIRI GRATIS DI NATALE",
+          "127 GIRI GRATIS",
+          "su 25 Cookies: Hit the Bonus",
+          "Deposito min.: 30 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 1 gen., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 32 · 1 GENNAIO",
+          "GIRI GRATIS DI NATALE",
+          "127 GIRI GRATIS",
+          "su 25 Cookies: Hit the Bonus",
+          "Deposito min.: 30 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 1 gen.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 32 · 1 GENNAIO",
+          "REGALO A SORPRESA",
+          "Si sblocca il 1 gennaio",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 1 gen.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Caffè dei fiocchi di neve",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 650,
+        "currency": "EUR",
+        "text": "65% FINO A 650 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Deposito min.: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 2 gen., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 33 · 2 GENNAIO",
+          "BONUS DI NATALE",
+          "65% FINO A 650 €",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 2 gen., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 33 · 2 GENNAIO",
+          "BONUS DI NATALE",
+          "65% FINO A 650 €",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 2 gen.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 33 · 2 GENNAIO",
+          "REGALO A SORPRESA",
+          "Si sblocca il 2 gennaio",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 2 gen.",
+          "Termini e condizioni completi"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Porto ghiacciato",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 GIRI GRATIS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Deposito min.: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Requisito di puntata: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valido fino al: 3 gen., 23:59"
+      },
+      "raw": {
+        "active": [
+          "GIORNO 34 · 3 GENNAIO",
+          "GIRI GRATIS DI NATALE",
+          "90 GIRI GRATIS",
+          "su Big Bass Christmas – Frozen Lake",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 3 gen., 23:59",
+          "DEPOSITA E RISCUOTI",
+          "Termini e condizioni completi"
+        ],
+        "expired": [
+          "GIORNO 34 · 3 GENNAIO",
+          "GIRI GRATIS DI NATALE",
+          "90 GIRI GRATIS",
+          "su Big Bass Christmas – Frozen Lake",
+          "Deposito min.: 25 €",
+          "Requisito di puntata: x25",
+          "Valido fino al: 23:59, 3 gen.",
+          "Regalo scaduto",
+          "Termini e condizioni completi"
+        ],
+        "locked": [
+          "GIORNO 34 · 3 GENNAIO",
+          "REGALO A SORPRESA",
+          "Si sblocca il 3 gennaio",
+          "Torna domani per sbloccare il regalo!",
+          "Bloccato · 3 gen.",
+          "Termini e condizioni completi"
+        ]
+      }
     }
   ]
 }

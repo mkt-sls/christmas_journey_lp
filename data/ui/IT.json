@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Accedi",
-    "campaign_dates": "1–26 DICEMBRE · 26 REGALI",
+    "campaign_dates": "1 DICEMBRE – 3 GENNAIO · 34 REGALI",
     "campaign_title": "JACKPOT NATALE",
     "subtitle": "Segui Babbo Natale in un villaggio inglese innevato. Ogni giorno si sblocca un nuovo regalo: aprilo e riscuoti il bonus.",
     "today": "OGGI",
@@ -17,7 +17,7 @@
     "unlocks_in": "Si sblocca tra {time}",
     "how_it_works": "Come funziona",
     "step1_title": "Torna ogni giorno",
-    "step1_body": "Dal 1° al 26 dicembre si sblocca ogni giorno una nuova località.",
+    "step1_body": "Dal 1° dicembre al 3 gennaio si sblocca ogni giorno una nuova località.",
     "step2_title": "Apri il regalo",
     "step2_body": "Tocca il regalo luminoso di oggi per scoprire il bonus.",
     "step3_title": "Deposita e riscuoti",
@@ -74,6 +74,14 @@
     "23": "Cassaforte di Babbo Natale",
     "24": "Stanza segreta",
     "25": "Sacco dei regali",
-    "26": "Forziere del Jackpot"
+    "26": "Forziere del Jackpot",
+    "27": "Ponte innevato",
+    "28": "Lago ghiacciato",
+    "29": "Viale delle lanterne di ghiaccio",
+    "30": "Rifugio invernale",
+    "31": "Piazza dei fuochi d’artificio",
+    "32": "Porta di Capodanno",
+    "33": "Caffè dei fiocchi di neve",
+    "34": "Porto ghiacciato"
   }
 }

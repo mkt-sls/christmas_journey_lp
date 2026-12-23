@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Connexion",
-    "campaign_dates": "1–26 DÉCEMBRE · 26 CADEAUX",
+    "campaign_dates": "1ER DÉCEMBRE – 3 JANVIER · 34 CADEAUX",
     "campaign_title": "JACKPOT NOËL",
     "subtitle": "Suis le père Noël dans un village anglais enneigé. Un nouveau cadeau se débloque chaque jour : ouvre-le et réclame ton bonus.",
     "today": "AUJOURD’HUI",
@@ -17,7 +17,7 @@
     "unlocks_in": "Se débloque dans {time}",
     "how_it_works": "Comment ça fonctionne",
     "step1_title": "Reviens chaque jour",
-    "step1_body": "Une nouvelle étape se débloque chaque jour, du 1er au 26 décembre.",
+    "step1_body": "Une nouvelle étape se débloque chaque jour, du 1er décembre au 3 janvier.",
     "step2_title": "Ouvre le cadeau",
     "step2_body": "Touche le cadeau lumineux du jour pour découvrir ton bonus.",
     "step3_title": "Dépose et réclame",
@@ -74,6 +74,14 @@
     "23": "Coffre-fort du père Noël",
     "24": "Chambre secrète",
     "25": "Sac de cadeaux",
-    "26": "Coffre au Jackpot"
+    "26": "Coffre au Jackpot",
+    "27": "Pont enneigé",
+    "28": "Lac gelé",
+    "29": "Allée des lanternes de glace",
+    "30": "Refuge d’hiver",
+    "31": "Place des feux d’artifice",
+    "32": "Porte du Nouvel An",
+    "33": "Café des flocons",
+    "34": "Port givré"
   }
 }

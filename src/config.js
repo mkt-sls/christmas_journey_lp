@@ -7,7 +7,7 @@ import { decodeLink } from './obfuscate.js';
 export const CAMPAIGN = {
   year: 2026,
   month: 12, // December
-  days: 26, // 1-26 December
+  days: 34, // 1 December 2026 - 3 January 2027 (26 until 2026-12-23; days 27+: scripts/add-extra-days.mjs)
 };
 
 export const links = {

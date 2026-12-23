@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Log in",
-    "campaign_dates": "1–26 DECEMBER · 26 GIFTS",
+    "campaign_dates": "1 DECEMBER – 3 JANUARY · 34 GIFTS",
     "campaign_title": "JACKPOT CHRISTMAS",
     "subtitle": "Follow Father Christmas through a snowy English village. A new gift unlocks every day — open it, claim your bonus.",
     "today": "TODAY",
@@ -17,7 +17,7 @@
     "unlocks_in": "Unlocks in {time}",
     "how_it_works": "How it works",
     "step1_title": "Visit every day",
-    "step1_body": "A new location unlocks each day, 1–26 December.",
+    "step1_body": "A new location unlocks each day, 1 December – 3 January.",
     "step2_title": "Open the gift",
     "step2_body": "Tap today’s glowing gift to reveal your bonus.",
     "step3_title": "Deposit & claim",
@@ -74,6 +74,14 @@
     "23": "Santa’s Safe",
     "24": "Secret Room",
     "25": "Gift Bag",
-    "26": "Jackpot Chest"
+    "26": "Jackpot Chest",
+    "27": "Snowy Bridge",
+    "28": "Frozen Lake",
+    "29": "Ice Lantern Lane",
+    "30": "Winter Lodge",
+    "31": "Fireworks Square",
+    "32": "New Year’s Gate",
+    "33": "Snowflake Café",
+    "34": "Frosty Harbour"
   }
 }

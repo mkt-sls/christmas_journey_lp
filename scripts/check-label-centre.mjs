@@ -1,6 +1,6 @@
 // Numeric check (mobile): the vertical MIDDLE of every route label equals the vertical MIDDLE of its gift (owner 2026-11-19).
 //
-//   node scripts/check-label-centre.mjs --width=360 [--markets=NL,TR] [--days=1-26] [--active-only] [--out=FILE.json] [--shots=DIR] [--ended]
+//   node scripts/check-label-centre.mjs --width=360 [--markets=NL,TR] [--days=1-34] [--active-only] [--out=FILE.json] [--shots=DIR] [--ended]
 //
 // ONE width per process (small machine). For every market x day it opens ?date=2026-12-DD&market=XX (mobile layout), pauses every
 // animation at t = 0 and measures, from the rendered page:
@@ -10,7 +10,7 @@
 //   delta         = label middle - gift middle (positive = label sits lower than the gift)
 // For today's (active) label it also reports what the label covers: opaque gift art pixels, the TODAY pill, Santa's image box
 // and every other label (rectangle intersections, CSS px).
-// --ended: the campaign-ended page (mirrors check-texts --ended): ONE load per market at ?date=2026-12-28 (no active gift, all three
+// --ended: the campaign-ended page (mirrors check-texts --ended): ONE load per market at ?date=2027-01-05 (no active gift, all three
 //   labels are past). --days is ignored. Owner decisions (commit 5ec1c40), keyed on what src/render/route.js does (state 'missed' +
 //   slot): the past label of slot > 0 stays TOP-pinned (not centred) -> reported "expected (owner decision 5ec1c40)", not a failure;
 //   the past label of slot 0 is centred then raised by MOBILE.pastSlot0Raise stage px -> expected delta = -raise x stage scale (the
@@ -43,12 +43,12 @@ const args = process.argv.slice(2);
 const arg = (name) => args.find((a) => a.startsWith(`--${name}=`))?.slice(name.length + 3);
 const WIDTH = Number(arg('width') || 390);
 const ONLY = arg('markets')?.split(',');
-const [D0, D1] = (arg('days') || '1-26').split('-').map(Number);
+const [D0, D1] = (arg('days') || '1-34').split('-').map(Number);
 const ACTIVE_ONLY = args.includes('--active-only');
 const OUT = arg('out');
 const SHOTS = arg('shots');
 const ENDED = args.includes('--ended');
-const ENDED_DATE = '2026-12-28'; // same date as check-texts --ended
+const ENDED_DATE = '2027-01-05'; // same date as check-texts --ended
 const TOL = 1; // px, as the existing '>1px' counts
 // --mobile: phone emulation (touch, overlay scrollbars => stage = full viewport width like a real phone, no 15px gutter)
 const MOBILE_EMU = args.includes('--mobile');
@@ -221,8 +221,8 @@ async function main() {
     const ctx = await browser.newContext({ viewport: { width: WIDTH, height: 844 }, deviceScaleFactor: SHOTS ? 2 : MOBILE_EMU ? 3 : 1, ...(MOBILE_EMU ? { isMobile: true, hasTouch: true } : {}) });
     const page = await ctx.newPage();
     for (const market of MARKETS)
-      for (let day = ENDED ? 28 : D0; day <= (ENDED ? 28 : D1); day++) {
-        const date = ENDED ? ENDED_DATE : `2026-12-${String(day).padStart(2, '0')}`;
+      for (let day = ENDED ? 36 : D0; day <= (ENDED ? 36 : D1); day++) {
+        const date = ENDED ? ENDED_DATE : new Date(Date.UTC(2026, 11, day)).toISOString().slice(0, 10);
         await page.goto(`${base}/?date=${date}&market=${market}`, { waitUntil: 'networkidle' });
         await page.waitForSelector(ENDED ? '.label' : '.label--active');
         await page.evaluate(async () => {

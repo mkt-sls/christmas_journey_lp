@@ -1458,6 +1458,454 @@
           "Modalités et conditions complètes"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Pont enneigé",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 950,
+        "currency": "CAD",
+        "text": "66 % JUSQU’À 950 CAD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "CAD",
+        "text": "Dépôt min. : 25 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 27 déc."
+      },
+      "raw": {
+        "active": [
+          "JOUR 27 · 27 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "66 % JUSQU’À 950 CAD",
+          "Dépôt min. : 25 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 27 déc.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 27 · 27 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "66 % JUSQU’À 950 CAD",
+          "Dépôt min. : 25 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 27 déc.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 27 · 27 DÉCEMBRE",
+          "CADEAU SURPRISE",
+          "S’ouvre le 27 décembre",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 27 déc.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Lac gelé",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 1000,
+        "currency": "CAD",
+        "text": "70 % JUSQU’À 1 000 CAD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 40,
+        "currency": "CAD",
+        "text": "Dépôt min. : 40 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 28 déc."
+      },
+      "raw": {
+        "active": [
+          "JOUR 28 · 28 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "70 % JUSQU’À 1 000 CAD",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 28 déc.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 28 · 28 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "70 % JUSQU’À 1 000 CAD",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 28 déc.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 28 · 28 DÉCEMBRE",
+          "CADEAU SURPRISE",
+          "S’ouvre le 28 décembre",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 28 déc.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Allée des lanternes de glace",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 800,
+        "currency": "CAD",
+        "text": "80 % JUSQU’À 800 CAD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 50,
+        "currency": "CAD",
+        "text": "Dépôt min. : 50 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 29 déc."
+      },
+      "raw": {
+        "active": [
+          "JOUR 29 · 29 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "80 % JUSQU’À 800 CAD",
+          "Dépôt min. : 50 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 29 déc.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 29 · 29 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "80 % JUSQU’À 800 CAD",
+          "Dépôt min. : 50 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 29 déc.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 29 · 29 DÉCEMBRE",
+          "CADEAU SURPRISE",
+          "S’ouvre le 29 décembre",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 29 déc.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Refuge d’hiver",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 TOURS GRATUITS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 40,
+        "currency": "CAD",
+        "text": "Dépôt min. : 40 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 30 déc."
+      },
+      "raw": {
+        "active": [
+          "JOUR 30 · 30 DÉCEMBRE",
+          "TOURS GRATUITS DE NOËL",
+          "117 TOURS GRATUITS",
+          "sur Big Bass Christmas – Frozen Lake",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 30 déc.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 30 · 30 DÉCEMBRE",
+          "TOURS GRATUITS DE NOËL",
+          "117 TOURS GRATUITS",
+          "sur Big Bass Christmas – Frozen Lake",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 30 déc.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 30 · 30 DÉCEMBRE",
+          "CADEAU SURPRISE",
+          "S’ouvre le 30 décembre",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 30 déc.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Place des feux d’artifice",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 600,
+        "currency": "CAD",
+        "text": "90 % JUSQU’À 600 CAD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 55,
+        "currency": "CAD",
+        "text": "Dépôt min. : 55 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 31 déc."
+      },
+      "raw": {
+        "active": [
+          "JOUR 31 · 31 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "90 % JUSQU’À 600 CAD",
+          "Dépôt min. : 55 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 31 déc.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 31 · 31 DÉCEMBRE",
+          "BONUS DE NOËL",
+          "90 % JUSQU’À 600 CAD",
+          "Dépôt min. : 55 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 31 déc.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 31 · 31 DÉCEMBRE",
+          "CADEAU SURPRISE",
+          "S’ouvre le 31 décembre",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 31 déc.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Porte du Nouvel An",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 TOURS GRATUITS"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 50,
+        "currency": "CAD",
+        "text": "Dépôt min. : 50 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 1er janv."
+      },
+      "raw": {
+        "active": [
+          "JOUR 32 · 1ER JANVIER",
+          "TOURS GRATUITS DE NOËL",
+          "127 TOURS GRATUITS",
+          "sur 25 Cookies: Hit the Bonus",
+          "Dépôt min. : 50 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 1er janv.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 32 · 1ER JANVIER",
+          "TOURS GRATUITS DE NOËL",
+          "127 TOURS GRATUITS",
+          "sur 25 Cookies: Hit the Bonus",
+          "Dépôt min. : 50 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 1er janv.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 32 · 1ER JANVIER",
+          "CADEAU SURPRISE",
+          "S’ouvre le 1er janvier",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 1er janv.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Café des flocons",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 1000,
+        "currency": "CAD",
+        "text": "65 % JUSQU’À 1 000 CAD"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 40,
+        "currency": "CAD",
+        "text": "Dépôt min. : 40 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 2 janv."
+      },
+      "raw": {
+        "active": [
+          "JOUR 33 · 2 JANVIER",
+          "BONUS DE NOËL",
+          "65 % JUSQU’À 1 000 CAD",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 2 janv.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 33 · 2 JANVIER",
+          "BONUS DE NOËL",
+          "65 % JUSQU’À 1 000 CAD",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 2 janv.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 33 · 2 JANVIER",
+          "CADEAU SURPRISE",
+          "S’ouvre le 2 janvier",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 2 janv.",
+          "Modalités et conditions complètes"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Port givré",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 TOURS GRATUITS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 40,
+        "currency": "CAD",
+        "text": "Dépôt min. : 40 CAD"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Exigence de mise : x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Valide jusqu’au : 23 h 59, 3 janv."
+      },
+      "raw": {
+        "active": [
+          "JOUR 34 · 3 JANVIER",
+          "TOURS GRATUITS DE NOËL",
+          "90 TOURS GRATUITS",
+          "sur Big Bass Christmas – Frozen Lake",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 3 janv.",
+          "Déposez et réclamez",
+          "Modalités et conditions complètes"
+        ],
+        "expired": [
+          "JOUR 34 · 3 JANVIER",
+          "TOURS GRATUITS DE NOËL",
+          "90 TOURS GRATUITS",
+          "sur Big Bass Christmas – Frozen Lake",
+          "Dépôt min. : 40 CAD",
+          "Exigence de mise : x25",
+          "Valide jusqu’au : 23 h 59, 3 janv.",
+          "Cadeau expiré",
+          "Modalités et conditions complètes"
+        ],
+        "locked": [
+          "JOUR 34 · 3 JANVIER",
+          "CADEAU SURPRISE",
+          "S’ouvre le 3 janvier",
+          "Revenez demain pour débloquer ce cadeau",
+          "Verrouillé · 3 janv.",
+          "Modalités et conditions complètes"
+        ]
+      }
     }
   ],
   "translatedBy": "client (French in EN_CAD tab, 2026-11-20); agency fixes: deadline row layout, Xmas, 1 000, 1er",

@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Inloggen",
-    "campaign_dates": "1–26 DECEMBER · 26 CADEAUS",
+    "campaign_dates": "1 DECEMBER – 3 JANUARI · 34 CADEAUS",
     "campaign_title": "JACKPOT KERST",
     "subtitle": "Volg de kerstman door een besneeuwd Engels dorp. Elke dag wordt er een nieuw cadeau ontgrendeld. Open het en claim je bonus.",
     "today": "VANDAAG",
@@ -17,7 +17,7 @@
     "unlocks_in": "Ontgrendelt over {time}",
     "how_it_works": "Zo werkt het",
     "step1_title": "Kom elke dag langs",
-    "step1_body": "Van 1 t/m 26 december wordt elke dag een nieuwe locatie ontgrendeld.",
+    "step1_body": "Van 1 december t/m 3 januari wordt elke dag een nieuwe locatie ontgrendeld.",
     "step2_title": "Open het cadeau",
     "step2_body": "Tik op het lichtgevende cadeau van vandaag om je bonus te ontdekken.",
     "step3_title": "Storten & claimen",
@@ -74,6 +74,14 @@
     "23": "De kluis van de kerstman",
     "24": "Geheime kamer",
     "25": "Cadeauzak",
-    "26": "Jackpotkist"
+    "26": "Jackpotkist",
+    "27": "Besneeuwde brug",
+    "28": "Bevroren meer",
+    "29": "IJslantaarnlaan",
+    "30": "Winterhut",
+    "31": "Vuurwerkplein",
+    "32": "Nieuwjaarspoort",
+    "33": "Sneeuwvlokcafé",
+    "34": "IJzige haven"
   }
 }

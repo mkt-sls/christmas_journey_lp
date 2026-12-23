@@ -1458,6 +1458,454 @@
           "Tüm şartlar ve koşullar"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Karlı Köprü",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 33000,
+        "currency": "TRY",
+        "text": "%66 BONUS, 33.000 TRY’YE KADAR"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 1200,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.200 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 27 Ara"
+      },
+      "raw": {
+        "active": [
+          "GÜN 27 · 27 ARALIK",
+          "NOEL BONUSU",
+          "%66 BONUS, 33.000 TRY’YE KADAR",
+          "Min. yatırım: 1.200 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 27 Ara",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 27 · 27 ARALIK",
+          "NOEL BONUSU",
+          "%66 BONUS, 33.000 TRY’YE KADAR",
+          "Min. yatırım: 1.200 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 27 Ara",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 27 · 27 ARALIK",
+          "SÜRPRİZ HEDİYE",
+          "Aralık 27 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 27 Ara",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Donmuş Göl",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 35000,
+        "currency": "TRY",
+        "text": "%70 BONUS, 35.000 TRY’YE KADAR"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 1300,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.300 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 28 Ara"
+      },
+      "raw": {
+        "active": [
+          "GÜN 28 · 28 ARALIK",
+          "NOEL BONUSU",
+          "%70 BONUS, 35.000 TRY’YE KADAR",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 28 Ara",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 28 · 28 ARALIK",
+          "NOEL BONUSU",
+          "%70 BONUS, 35.000 TRY’YE KADAR",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 28 Ara",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 28 · 28 ARALIK",
+          "SÜRPRİZ HEDİYE",
+          "Aralık 28 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 28 Ara",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Buz Fenerleri Sokağı",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 28000,
+        "currency": "TRY",
+        "text": "%80 BONUS, 28.000 TRY’YE KADAR"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 1600,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.600 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 29 Ara"
+      },
+      "raw": {
+        "active": [
+          "GÜN 29 · 29 ARALIK",
+          "NOEL BONUSU",
+          "%80 BONUS, 28.000 TRY’YE KADAR",
+          "Min. yatırım: 1.600 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 29 Ara",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 29 · 29 ARALIK",
+          "NOEL BONUSU",
+          "%80 BONUS, 28.000 TRY’YE KADAR",
+          "Min. yatırım: 1.600 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 29 Ara",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 29 · 29 ARALIK",
+          "SÜRPRİZ HEDİYE",
+          "Aralık 29 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 29 Ara",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Kış Kulübesi",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 FREESPİN"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 1300,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.300 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 30 Ara"
+      },
+      "raw": {
+        "active": [
+          "GÜN 30 · 30 ARALIK",
+          "NOEL FREESPİNLERİ",
+          "117 FREESPİN",
+          "oyununda Big Bass Christmas – Frozen Lake",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 30 Ara",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 30 · 30 ARALIK",
+          "NOEL FREESPİNLERİ",
+          "117 FREESPİN",
+          "oyununda Big Bass Christmas – Frozen Lake",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 30 Ara",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 30 · 30 ARALIK",
+          "SÜRPRİZ HEDİYE",
+          "Aralık 30 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 30 Ara",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Havai Fişek Meydanı",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 22000,
+        "currency": "TRY",
+        "text": "%90 BONUS, 22.000 TRY’YE KADAR"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 1900,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.900 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 31 Ara"
+      },
+      "raw": {
+        "active": [
+          "GÜN 31 · 31 ARALIK",
+          "NOEL BONUSU",
+          "%90 BONUS, 22.000 TRY’YE KADAR",
+          "Min. yatırım: 1.900 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 31 Ara",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 31 · 31 ARALIK",
+          "NOEL BONUSU",
+          "%90 BONUS, 22.000 TRY’YE KADAR",
+          "Min. yatırım: 1.900 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 31 Ara",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 31 · 31 ARALIK",
+          "SÜRPRİZ HEDİYE",
+          "Aralık 31 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 31 Ara",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Yeni Yıl Kapısı",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 FREESPİN"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 1600,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.600 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 1 Oca"
+      },
+      "raw": {
+        "active": [
+          "GÜN 32 · 1 OCAK",
+          "NOEL FREESPİNLERİ",
+          "127 FREESPİN",
+          "oyununda 25 Cookies: Hit the Bonus",
+          "Min. yatırım: 1.600 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 1 Oca",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 32 · 1 OCAK",
+          "NOEL FREESPİNLERİ",
+          "127 FREESPİN",
+          "oyununda 25 Cookies: Hit the Bonus",
+          "Min. yatırım: 1.600 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 1 Oca",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 32 · 1 OCAK",
+          "SÜRPRİZ HEDİYE",
+          "Ocak 1 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 1 Oca",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Kar Tanesi Kafe",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 35000,
+        "currency": "TRY",
+        "text": "%65 BONUS, 35.000 TRY’YE KADAR"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 1300,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.300 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 2 Oca"
+      },
+      "raw": {
+        "active": [
+          "GÜN 33 · 2 OCAK",
+          "NOEL BONUSU",
+          "%65 BONUS, 35.000 TRY’YE KADAR",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 2 Oca",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 33 · 2 OCAK",
+          "NOEL BONUSU",
+          "%65 BONUS, 35.000 TRY’YE KADAR",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 2 Oca",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 33 · 2 OCAK",
+          "SÜRPRİZ HEDİYE",
+          "Ocak 2 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 2 Oca",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Buzlu Liman",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 FREESPİN"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 1300,
+        "currency": "TRY",
+        "text": "Min. yatırım: 1.300 TRY"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Çevrim şartı: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Son geçerlilik: 23:59, 3 Oca"
+      },
+      "raw": {
+        "active": [
+          "GÜN 34 · 3 OCAK",
+          "NOEL FREESPİNLERİ",
+          "90 FREESPİN",
+          "oyununda Big Bass Christmas – Frozen Lake",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 3 Oca",
+          "YATIR & AL",
+          "Tüm şartlar ve koşullar"
+        ],
+        "expired": [
+          "GÜN 34 · 3 OCAK",
+          "NOEL FREESPİNLERİ",
+          "90 FREESPİN",
+          "oyununda Big Bass Christmas – Frozen Lake",
+          "Min. yatırım: 1.300 TRY",
+          "Çevrim şartı: x25",
+          "Son geçerlilik: 23:59, 3 Oca",
+          "Hediyenin süresi doldu",
+          "Tüm şartlar ve koşullar"
+        ],
+        "locked": [
+          "GÜN 34 · 3 OCAK",
+          "SÜRPRİZ HEDİYE",
+          "Ocak 3 tarihinde açılır",
+          "Bu hediyeyi açmak için yarın tekrar gel!",
+          "Kilitli · 3 Oca",
+          "Tüm şartlar ve koşullar"
+        ]
+      }
     }
   ]
 }

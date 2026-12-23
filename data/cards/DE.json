@@ -1458,6 +1458,454 @@
           "Vollständige Teilnahmebedingungen"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Verschneite Brücke",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 600,
+        "currency": "EUR",
+        "text": "66% BIS ZU 600 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 22,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 22 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 27. Dez."
+      },
+      "raw": {
+        "active": [
+          "TAG 27 · 27. DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "66% BIS ZU 600 €",
+          "Mindesteinzahlung: 22 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 27. Dez.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 27 · 27 DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "66% BIS ZU 600 €",
+          "Mindesteinzahlung: 22 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 27 Dez.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 27 · 27 DEZEMBER",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 27. Dezember verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 27. Dez.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Zugefrorener See",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 650,
+        "currency": "EUR",
+        "text": "70% BIS ZU 650 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 28. Dez."
+      },
+      "raw": {
+        "active": [
+          "TAG 28 · 28. DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "70% BIS ZU 650 €",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 28. Dez.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 28 · 28 DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "70% BIS ZU 650 €",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 28 Dez.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 28 · 28 DEZEMBER",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 28. Dezember verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 28. Dez.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Eislaternengasse",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 500,
+        "currency": "EUR",
+        "text": "80% BIS ZU 500 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 30,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 30 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 29. Dez."
+      },
+      "raw": {
+        "active": [
+          "TAG 29 · 29. DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "80% BIS ZU 500 €",
+          "Mindesteinzahlung: 30 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 29. Dez.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 29 · 29 DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "80% BIS ZU 500 €",
+          "Mindesteinzahlung: 30 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 29 Dez.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 29 · 29 DEZEMBER",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 29. Dezember verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 29. Dez.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Winterhütte",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 FREISPIELE"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 30. Dez."
+      },
+      "raw": {
+        "active": [
+          "TAG 30 · 30. DEZEMBER",
+          "WEIHNACHTS-FREISPIELE",
+          "117 FREISPIELE",
+          "in Big Bass Christmas – Frozen Lake",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 30. Dez.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 30 · 30 DEZEMBER",
+          "WEIHNACHTS-FREISPIELE",
+          "117 FREISPIELE",
+          "in Big Bass Christmas – Frozen Lake",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 30 Dez.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 30 · 30 DEZEMBER",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 30. Dezember verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 30. Dez.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Feuerwerksplatz",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 400,
+        "currency": "EUR",
+        "text": "90% BIS ZU 400 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 35,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 35 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 31. Dez."
+      },
+      "raw": {
+        "active": [
+          "TAG 31 · 31. DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "90% BIS ZU 400 €",
+          "Mindesteinzahlung: 35 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 31. Dez.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 31 · 31 DEZEMBER",
+          "WEIHNACHTSBONUS",
+          "90% BIS ZU 400 €",
+          "Mindesteinzahlung: 35 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 31 Dez.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 31 · 31 DEZEMBER",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 31. Dezember verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 31. Dez.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Neujahrstor",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 FREISPIELE"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 30,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 30 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 1. Jan."
+      },
+      "raw": {
+        "active": [
+          "TAG 32 · 1. JANUAR",
+          "WEIHNACHTS-FREISPIELE",
+          "127 FREISPIELE",
+          "in 25 Cookies: Hit the Bonus",
+          "Mindesteinzahlung: 30 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 1. Jan.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 32 · 1 JANUAR",
+          "WEIHNACHTS-FREISPIELE",
+          "127 FREISPIELE",
+          "in 25 Cookies: Hit the Bonus",
+          "Mindesteinzahlung: 30 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 1 Jan.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 32 · 1 JANUAR",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 1. Januar verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 1. Jan.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Schneeflockencafé",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 650,
+        "currency": "EUR",
+        "text": "65% BIS ZU 650 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 2. Jan."
+      },
+      "raw": {
+        "active": [
+          "TAG 33 · 2. JANUAR",
+          "WEIHNACHTSBONUS",
+          "65% BIS ZU 650 €",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 2. Jan.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 33 · 2 JANUAR",
+          "WEIHNACHTSBONUS",
+          "65% BIS ZU 650 €",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 2 Jan.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 33 · 2 JANUAR",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 2. Januar verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 2. Jan.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Frostiger Hafen",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 FREISPIELE"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Mindesteinzahlung: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Umsatzbedingung: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gültig bis: 23:59 Uhr, 3. Jan."
+      },
+      "raw": {
+        "active": [
+          "TAG 34 · 3. JANUAR",
+          "WEIHNACHTS-FREISPIELE",
+          "90 FREISPIELE",
+          "in Big Bass Christmas – Frozen Lake",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59 Uhr, 3. Jan.",
+          "EINZAHLEN & SICHERN",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "expired": [
+          "TAG 34 · 3 JANUAR",
+          "WEIHNACHTS-FREISPIELE",
+          "90 FREISPIELE",
+          "in Big Bass Christmas – Frozen Lake",
+          "Mindesteinzahlung: 25 €",
+          "Umsatzbedingung: x25",
+          "Gültig bis: 23:59, 3 Jan.",
+          "Geschenk abgelaufen",
+          "Vollständige Teilnahmebedingungen"
+        ],
+        "locked": [
+          "TAG 34 · 3 JANUAR",
+          "ÜBERRASCHUNGSGESCHENK",
+          "Ab 3. Januar verfügbar",
+          "Komm morgen zurück und sichere dir dein Geschenk!",
+          "Gesperrt · 3. Jan.",
+          "Vollständige Teilnahmebedingungen"
+        ]
+      }
     }
   ]
 }

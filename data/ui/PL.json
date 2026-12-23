@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Zaloguj się",
-    "campaign_dates": "1–26 GRUDNIA · 26 PREZENTÓW",
+    "campaign_dates": "1 GRUDNIA – 3 STYCZNIA · 34 PREZENTY",
     "campaign_title": "JACKPOT ŚWIĘTA",
     "subtitle": "Podążaj za Świętym Mikołajem przez zaśnieżoną angielską wioskę. Każdego dnia odblokowuje się nowy prezent: otwórz go i odbierz swój bonus.",
     "today": "DZIŚ",
@@ -17,7 +17,7 @@
     "unlocks_in": "Otwarcie za {time}",
     "how_it_works": "Jak to działa",
     "step1_title": "Wracaj codziennie",
-    "step1_body": "Od 1 do 26 grudnia każdego dnia odblokowuje się nowe miejsce.",
+    "step1_body": "Od 1 grudnia do 3 stycznia każdego dnia odblokowuje się nowe miejsce.",
     "step2_title": "Otwórz prezent",
     "step2_body": "Kliknij dzisiejszy świecący prezent, aby odkryć swój bonus.",
     "step3_title": "Wpłać i odbierz",
@@ -74,6 +74,14 @@
     "23": "Sejf Mikołaja",
     "24": "Tajny pokój",
     "25": "Worek z prezentami",
-    "26": "Skrzynia z jackpotem"
+    "26": "Skrzynia z jackpotem",
+    "27": "Zaśnieżony most",
+    "28": "Zamarznięte jezioro",
+    "29": "Aleja lodowych lampionów",
+    "30": "Zimowa chata",
+    "31": "Plac fajerwerków",
+    "32": "Noworoczna brama",
+    "33": "Kawiarnia „Śnieżynka”",
+    "34": "Mroźny port"
   }
 }

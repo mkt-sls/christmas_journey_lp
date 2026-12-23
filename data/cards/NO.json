@@ -1458,6 +1458,454 @@
           "Fullstendige vilkår"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Den snødekte broen",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 6000,
+        "currency": "NOK",
+        "text": "66% OPPTIL 6 000 NOK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 230,
+        "currency": "NOK",
+        "text": "Min. innskudd: 230 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 27. des."
+      },
+      "raw": {
+        "active": [
+          "DAG 27 · 27. DESEMBER",
+          "JULEBONUS",
+          "66% OPPTIL 6 000 NOK",
+          "Min. innskudd: 230 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 27. des.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 27 · 27. DESEMBER",
+          "JULEBONUS",
+          "66% OPPTIL 6 000 NOK",
+          "Min. innskudd: 230 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 27. des.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 27 · 27. DESEMBER",
+          "OVERRASKELSESGAVE",
+          "Åpnes 27. desember",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 27. des.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Den frosne innsjøen",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 7000,
+        "currency": "NOK",
+        "text": "70% OPPTIL 7 000 NOK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 280,
+        "currency": "NOK",
+        "text": "Min. innskudd: 280 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 28. des."
+      },
+      "raw": {
+        "active": [
+          "DAG 28 · 28. DESEMBER",
+          "JULEBONUS",
+          "70% OPPTIL 7 000 NOK",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 28. des.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 28 · 28. DESEMBER",
+          "JULEBONUS",
+          "70% OPPTIL 7 000 NOK",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 28. des.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 28 · 28. DESEMBER",
+          "OVERRASKELSESGAVE",
+          "Åpnes 28. desember",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 28. des.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Islyktstien",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 5000,
+        "currency": "NOK",
+        "text": "80% OPPTIL 5 000 NOK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 350,
+        "currency": "NOK",
+        "text": "Min. innskudd: 350 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 29. des."
+      },
+      "raw": {
+        "active": [
+          "DAG 29 · 29. DESEMBER",
+          "JULEBONUS",
+          "80% OPPTIL 5 000 NOK",
+          "Min. innskudd: 350 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 29. des.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 29 · 29. DESEMBER",
+          "JULEBONUS",
+          "80% OPPTIL 5 000 NOK",
+          "Min. innskudd: 350 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 29. des.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 29 · 29. DESEMBER",
+          "OVERRASKELSESGAVE",
+          "Åpnes 29. desember",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 29. des.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Vinterhytta",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 GRATISSPINN"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 280,
+        "currency": "NOK",
+        "text": "Min. innskudd: 280 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 30. des."
+      },
+      "raw": {
+        "active": [
+          "DAG 30 · 30. DESEMBER",
+          "JULESPINN",
+          "117 GRATISSPINN",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 30. des.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 30 · 30. DESEMBER",
+          "JULESPINN",
+          "117 GRATISSPINN",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 30. des.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 30 · 30. DESEMBER",
+          "OVERRASKELSESGAVE",
+          "Åpnes 30. desember",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 30. des.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Fyrverkeriplassen",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 4000,
+        "currency": "NOK",
+        "text": "90% OPPTIL 4 000 NOK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 400,
+        "currency": "NOK",
+        "text": "Min. innskudd: 400 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 31. des."
+      },
+      "raw": {
+        "active": [
+          "DAG 31 · 31. DESEMBER",
+          "JULEBONUS",
+          "90% OPPTIL 4 000 NOK",
+          "Min. innskudd: 400 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 31. des.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 31 · 31. DESEMBER",
+          "JULEBONUS",
+          "90% OPPTIL 4 000 NOK",
+          "Min. innskudd: 400 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 31. des.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 31 · 31. DESEMBER",
+          "OVERRASKELSESGAVE",
+          "Åpnes 31. desember",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 31. des.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Nyttårsporten",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 GRATISSPINN"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 350,
+        "currency": "NOK",
+        "text": "Min. innskudd: 350 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 1. jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 32 · 1. JANUAR",
+          "JULESPINN",
+          "127 GRATISSPINN",
+          "på 25 Cookies: Hit the Bonus",
+          "Min. innskudd: 350 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 1. jan.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 32 · 1. JANUAR",
+          "JULESPINN",
+          "127 GRATISSPINN",
+          "på 25 Cookies: Hit the Bonus",
+          "Min. innskudd: 350 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 1. jan.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 32 · 1. JANUAR",
+          "OVERRASKELSESGAVE",
+          "Åpnes 1. januar",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 1. jan.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Snøfnuggkafeen",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 7000,
+        "currency": "NOK",
+        "text": "65% OPPTIL 7 000 NOK"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 280,
+        "currency": "NOK",
+        "text": "Min. innskudd: 280 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 2. jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 33 · 2. JANUAR",
+          "JULEBONUS",
+          "65% OPPTIL 7 000 NOK",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 2. jan.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 33 · 2. JANUAR",
+          "JULEBONUS",
+          "65% OPPTIL 7 000 NOK",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 2. jan.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 33 · 2. JANUAR",
+          "OVERRASKELSESGAVE",
+          "Åpnes 2. januar",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 2. jan.",
+          "Fullstendige vilkår"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Den frosne havnen",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 GRATISSPINN"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 280,
+        "currency": "NOK",
+        "text": "Min. innskudd: 280 NOK"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Omsetningskrav: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Gyldig til: 23:59, 3. jan."
+      },
+      "raw": {
+        "active": [
+          "DAG 34 · 3. JANUAR",
+          "JULESPINN",
+          "90 GRATISSPINN",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 3. jan.",
+          "SETT INN & HENT",
+          "Fullstendige vilkår"
+        ],
+        "expired": [
+          "DAG 34 · 3. JANUAR",
+          "JULESPINN",
+          "90 GRATISSPINN",
+          "på Big Bass Christmas – Frozen Lake",
+          "Min. innskudd: 280 NOK",
+          "Omsetningskrav: x25",
+          "Gyldig til: 23:59, 3. jan.",
+          "Gaven er utløpt",
+          "Fullstendige vilkår"
+        ],
+        "locked": [
+          "DAG 34 · 3. JANUAR",
+          "OVERRASKELSESGAVE",
+          "Åpnes 3. januar",
+          "Kom tilbake i morgen for å låse opp gaven!",
+          "Låst · 3. jan.",
+          "Fullstendige vilkår"
+        ]
+      }
     }
   ]
 }

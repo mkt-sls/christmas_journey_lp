@@ -5,9 +5,9 @@ import enc from 'virtual:links-enc';
 import { decodeLink, encodeLink } from './obfuscate.js';
 
 describe('per-day deposit links', () => {
-  it('has 26 days', () => {
-    expect(links).toHaveLength(26);
-    expect(links.map((l) => l.day)).toEqual(Array.from({ length: 26 }, (_, i) => i + 1));
+  it('has 34 days', () => {
+    expect(links).toHaveLength(34);
+    expect(links.map((l) => l.day)).toEqual(Array.from({ length: 34 }, (_, i) => i + 1));
   });
   it('each link ends with promocode=<that day promo code>, no whitespace', () => {
     for (const l of links) {
@@ -18,7 +18,7 @@ describe('per-day deposit links', () => {
     }
   });
   it('promo codes are unique and depositLinkFor returns the day link for every market', () => {
-    expect(new Set(links.map((l) => l.promo)).size).toBe(26);
+    expect(new Set(links.map((l) => l.promo)).size).toBe(34);
     expect(depositLinkFor(1, 'DE')).toBe(links[0].deposit);
     expect(depositLinkFor(1, 'TR')).toBe(depositLinkFor(1, 'EN_GBP'));
     expect(depositLinkFor(1, 'DE').endsWith('promocode=FROST')).toBe(true);
@@ -27,7 +27,7 @@ describe('per-day deposit links', () => {
 
 describe('obfuscated deposit links', () => {
   const MARKETS = ['DE', 'EN_GBP', 'EN_USD', 'EN_AUD', 'EN_CAD', 'FR_CA', 'NL', 'BG', 'IT', 'NO', 'RU', 'SV', 'TR', 'DA', 'PL'];
-  it('encode/decode round-trips for all 26 days', () => {
+  it('encode/decode round-trips for all 34 days', () => {
     for (const l of links) expect(decodeLink(l.day, encodeLink(l.day, l.deposit)), `day ${l.day}`).toBe(l.deposit);
   });
   it('the encoded table holds no plaintext', () => {

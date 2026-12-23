@@ -14,6 +14,13 @@ This file replaces the 2026-11-20 handoff. Older history: `git log`, `docs/PLAN.
   - Copy sheet tab PL = gid 1526370949 (added by the client by 2026-11-26). The links sheet has a PLN column (R) since then.
 - QA: `?date=2026-12-07&market=DE` forces the date and the market. Tests: `npm test`, `npm run build`. `?date=` works in dev/Pages only, never in ChristmasJourney.zip (built with VITE_CLIENT=1).
 
+## Extended to 3 January (owner 2026-12-23)
+- The campaign has 34 days: 27 December - 3 January added (`CAMPAIGN.days` in `src/config.js`). Days 1-26 are unchanged.
+- Source: sheet `1ON55IolRa8Ym8N1VyO6zvn2F78qe25URucG7cybHTiI` gid 0, saved as `data/source/extra-days.csv`. `scripts/add-extra-days.mjs` builds the days (also run at the end of `import-links.mjs`).
+- Owner decisions: the bonus percent comes from the "Bonus (EUR)" column for every currency; the minimum deposits of this sheet are correct as they are (27 Dec: 25 CAD, 25 AUD, 95 PLN); the 8 location names are ours, translated by us.
+- Promo codes come from the links (FROZEN30, JAN2), not from the promo column (FRONZEN30, Jan2).
+- `ChristmasJourney.zip` was not rebuilt for this change.
+
 ## Working with the owner
 - Reply in Romanian, short and explicit. Explain in plain words with a concrete example from this page, and say what was
   measured and what was reasoned.

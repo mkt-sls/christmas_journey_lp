@@ -1458,6 +1458,454 @@
           "Pełny regulamin"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Zaśnieżony most",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 2600,
+        "currency": "PLN",
+        "text": "66% DO 2 600 PLN"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 95,
+        "currency": "PLN",
+        "text": "Min. depozyt: 95 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 27 gru."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 27 · 27 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "66% DO 2 600 PLN",
+          "Min. depozyt: 95 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 27 gru.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 27 · 27 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "66% DO 2 600 PLN",
+          "Min. depozyt: 95 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 27 gru.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 27 · 27 GRUDNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 27 GRUDNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 27 GRU.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Zamarznięte jezioro",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 2900,
+        "currency": "PLN",
+        "text": "70% DO 2 900 PLN"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 110,
+        "currency": "PLN",
+        "text": "Min. depozyt: 110 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 28 gru."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 28 · 28 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "70% DO 2 900 PLN",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 28 gru.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 28 · 28 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "70% DO 2 900 PLN",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 28 gru.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 28 · 28 GRUDNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 28 GRUDNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 28 GRU.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "Aleja lodowych lampionów",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 2200,
+        "currency": "PLN",
+        "text": "80% DO 2 200 PLN"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 135,
+        "currency": "PLN",
+        "text": "Min. depozyt: 135 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 29 gru."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 29 · 29 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "80% DO 2 200 PLN",
+          "Min. depozyt: 135 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 29 gru.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 29 · 29 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "80% DO 2 200 PLN",
+          "Min. depozyt: 135 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 29 gru.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 29 · 29 GRUDNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 29 GRUDNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 29 GRU.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Zimowa chata",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 DARMOWYCH SPINÓW"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 110,
+        "currency": "PLN",
+        "text": "Min. depozyt: 110 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 30 gru."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 30 · 30 GRUDNIA",
+          "ŚWIĄTECZNE DARMOWE SPINY",
+          "117 DARMOWYCH SPINÓW",
+          "na Big Bass Christmas – Frozen Lake",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 30 gru.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 30 · 30 GRUDNIA",
+          "ŚWIĄTECZNE DARMOWE SPINY",
+          "117 DARMOWYCH SPINÓW",
+          "na Big Bass Christmas – Frozen Lake",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 30 gru.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 30 · 30 GRUDNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 30 GRUDNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 30 GRU.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Plac fajerwerków",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 1800,
+        "currency": "PLN",
+        "text": "90% DO 1 800 PLN"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 155,
+        "currency": "PLN",
+        "text": "Min. depozyt: 155 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 31 gru."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 31 · 31 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "90% DO 1 800 PLN",
+          "Min. depozyt: 155 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 31 gru.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 31 · 31 GRUDNIA",
+          "ŚWIĄTECZNY BONUS",
+          "90% DO 1 800 PLN",
+          "Min. depozyt: 155 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 31 gru.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 31 · 31 GRUDNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 31 GRUDNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 31 GRU.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Noworoczna brama",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 DARMOWYCH SPINÓW"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 135,
+        "currency": "PLN",
+        "text": "Min. depozyt: 135 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 1 sty."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 32 · 1 STYCZNIA",
+          "ŚWIĄTECZNE DARMOWE SPINY",
+          "127 DARMOWYCH SPINÓW",
+          "na 25 Cookies: Hit the Bonus",
+          "Min. depozyt: 135 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 1 sty.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 32 · 1 STYCZNIA",
+          "ŚWIĄTECZNE DARMOWE SPINY",
+          "127 DARMOWYCH SPINÓW",
+          "na 25 Cookies: Hit the Bonus",
+          "Min. depozyt: 135 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 1 sty.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 32 · 1 STYCZNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 1 STYCZNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 1 STY.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Kawiarnia „Śnieżynka”",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 2900,
+        "currency": "PLN",
+        "text": "65% DO 2 900 PLN"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 110,
+        "currency": "PLN",
+        "text": "Min. depozyt: 110 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 2 sty."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 33 · 2 STYCZNIA",
+          "ŚWIĄTECZNY BONUS",
+          "65% DO 2 900 PLN",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 2 sty.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 33 · 2 STYCZNIA",
+          "ŚWIĄTECZNY BONUS",
+          "65% DO 2 900 PLN",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 2 sty.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 33 · 2 STYCZNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 2 STYCZNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 2 STY.",
+          "Pełny regulamin"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "Mroźny port",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 DARMOWYCH SPINÓW"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 110,
+        "currency": "PLN",
+        "text": "Min. depozyt: 110 PLN"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Wymagany obrót: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Ważne do: 23:59, 3 sty."
+      },
+      "raw": {
+        "active": [
+          "DZIEŃ 34 · 3 STYCZNIA",
+          "ŚWIĄTECZNE DARMOWE SPINY",
+          "90 DARMOWYCH SPINÓW",
+          "na Big Bass Christmas – Frozen Lake",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 3 sty.",
+          "WPŁAĆ I ODBIERZ",
+          "Pełny regulamin"
+        ],
+        "expired": [
+          "DZIEŃ 34 · 3 STYCZNIA",
+          "ŚWIĄTECZNE DARMOWE SPINY",
+          "90 DARMOWYCH SPINÓW",
+          "na Big Bass Christmas – Frozen Lake",
+          "Min. depozyt: 110 PLN",
+          "Wymagany obrót: x25",
+          "Ważne do: 23:59, 3 sty.",
+          "PREZENT WYGASŁ",
+          "Pełny regulamin"
+        ],
+        "locked": [
+          "DZIEŃ 34 · 3 STYCZNIA",
+          "NIESPODZIANKA",
+          "OTWARCIE 3 STYCZNIA",
+          "Wróć jutro, aby odblokować ten prezent",
+          "ZABLOKOWANE · 3 STY.",
+          "Pełny regulamin"
+        ]
+      }
     }
   ],
   "translatedBy": "client (PL tab, 2026-11-26); agency fixes: game line, DARMOWE SPINY after 2-4, term-row colons and \"gru.\", locked card day"

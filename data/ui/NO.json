@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Logg inn",
-    "campaign_dates": "1.–26. DESEMBER · 26 GAVER",
+    "campaign_dates": "1. DESEMBER – 3. JANUAR · 34 GAVER",
     "campaign_title": "JACKPOT JUL",
     "subtitle": "Følg julenissen gjennom en snødekt engelsk landsby. En ny gave låses opp hver dag. Åpne den og hent bonusen din.",
     "today": "I DAG",
@@ -17,7 +17,7 @@
     "unlocks_in": "Låses opp om {time}",
     "how_it_works": "Slik fungerer det",
     "step1_title": "Kom innom hver dag",
-    "step1_body": "Fra 1. til 26. desember låses et nytt sted opp hver dag.",
+    "step1_body": "Fra 1. desember til 3. januar låses et nytt sted opp hver dag.",
     "step2_title": "Åpne gaven",
     "step2_body": "Trykk på dagens lysende gave for å se bonusen din.",
     "step3_title": "Sett inn og hent",
@@ -74,6 +74,14 @@
     "23": "Julenissens safe",
     "24": "Det hemmelige rommet",
     "25": "Gavesekken",
-    "26": "Jackpot-kisten"
+    "26": "Jackpot-kisten",
+    "27": "Den snødekte broen",
+    "28": "Den frosne innsjøen",
+    "29": "Islyktstien",
+    "30": "Vinterhytta",
+    "31": "Fyrverkeriplassen",
+    "32": "Nyttårsporten",
+    "33": "Snøfnuggkafeen",
+    "34": "Den frosne havnen"
   }
 }

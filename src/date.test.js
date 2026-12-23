@@ -8,7 +8,7 @@ import { fill, longDate, shortDate } from './i18n.js';
 const at = (q) => parseNow('?date=' + q);
 const states = (q) => {
   const today = campaignDay(at(q));
-  return Array.from({ length: 26 }, (_, i) => dayState(i + 1, today));
+  return Array.from({ length: 34 }, (_, i) => dayState(i + 1, today));
 };
 
 describe('day states from ?date=', () => {
@@ -31,8 +31,8 @@ describe('day states from ?date=', () => {
     expect(s.slice(0, 25).every((x) => x === 'missed')).toBe(true);
     expect(s[25]).toBe('active');
   });
-  it('2026-12-27: everything missed', () => {
-    expect(states('2026-12-27').every((s) => s === 'missed')).toBe(true);
+  it('2027-01-04: everything missed', () => {
+    expect(states('2027-01-04').every((s) => s === 'missed')).toBe(true);
   });
   it('day switches at local midnight', () => {
     expect(campaignDay(at('2026-12-07T23:59:59'))).toBe(7);
@@ -69,19 +69,19 @@ describe('route window', () => {
     expect(visibleDays(2, 5)).toEqual({ days: [1, 2, 3, 4, 5], todayIndex: 1 });
   });
   it('desktop: clamps at the end', () => {
-    expect(visibleDays(26, 5)).toEqual({ days: [22, 23, 24, 25, 26], todayIndex: 4 });
-    expect(visibleDays(25, 5)).toEqual({ days: [22, 23, 24, 25, 26], todayIndex: 3 });
+    expect(visibleDays(34, 5)).toEqual({ days: [30, 31, 32, 33, 34], todayIndex: 4 });
+    expect(visibleDays(33, 5)).toEqual({ days: [30, 31, 32, 33, 34], todayIndex: 3 });
   });
   it('mobile: 3 days, clamped', () => {
     expect(visibleDays(7, 3)).toEqual({ days: [6, 7, 8], todayIndex: 1 });
     expect(visibleDays(1, 3).days).toEqual([1, 2, 3]);
-    expect(visibleDays(26, 3).days).toEqual([24, 25, 26]);
+    expect(visibleDays(34, 3).days).toEqual([32, 33, 34]);
   });
   it('before / after the campaign', () => {
     expect(visibleDays(0, 5)).toEqual({ days: [1, 2, 3, 4, 5], todayIndex: -1 });
-    expect(visibleDays(27, 5)).toEqual({ days: [22, 23, 24, 25, 26], todayIndex: -1 });
+    expect(visibleDays(35, 5)).toEqual({ days: [30, 31, 32, 33, 34], todayIndex: -1 });
     expect(windowStart(-30, 3)).toBe(1);
-    expect(windowStart(99, 3)).toBe(24);
+    expect(windowStart(99, 3)).toBe(32);
   });
 });
 
@@ -146,6 +146,17 @@ describe('date formatting matches the sheet samples (Dec 7 2026)', () => {
     expect(shortDate(new Date(2026, 11, 21), 'FR_CA').replace(/\s/g, ' ')).toBe('21 DÉC.');
     expect(shortDate(dec1, 'EN')).toBe('DEC 1');
     expect(shortDate(dec1, 'IT').replace(/\s/g, ' ')).toBe('1 DIC.');
+  });
+  it('January dates: campaign days 27-34 cross the new year (owner 2026-12-23)', () => {
+    expect(campaignDay(at('2026-12-27T00:00:00'))).toBe(27);
+    expect(campaignDay(at('2026-12-31T23:59:59'))).toBe(31);
+    expect(campaignDay(at('2027-01-01T00:00:00'))).toBe(32);
+    expect(campaignDay(at('2027-01-03T23:59:59'))).toBe(34);
+    const jan1 = new Date(2027, 0, 1);
+    expect(shortDate(jan1, 'EN')).toBe('JAN 1');
+    expect(shortDate(jan1, 'BG')).toBe('1 ЯНУ.');
+    expect(shortDate(jan1, 'FR_CA')).toBe('1ER\u00a0JANV.');
+    expect(longDate(jan1, 'DE')).toBe('1. Januar');
   });
   it('fills templates', () => {
     expect(fill('TOMORROW · {date}', { date: 'DEC 8' })).toBe('TOMORROW · DEC 8');

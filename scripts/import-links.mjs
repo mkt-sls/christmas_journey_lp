@@ -123,7 +123,7 @@ for (const mk of markets) {
     notInSheet.push(`${mk.id} (${mk.currency})`);
     continue;
   }
-  const cards = readJson(`data/cards/${mk.id}.json`).days;
+  const cards = readJson(`data/cards/${mk.id}.json`).days.filter((d) => d.day <= DAYS); // days 27+ have their own sheet
   for (const c of cards) {
     const s = sheet[c.day - 1];
     const a = s.amounts[mk.currency];
@@ -166,3 +166,6 @@ if (rows.length) {
 md.push('');
 fs.writeFileSync(path.join(root, 'data/source/links-diff.md'), md.join('\n'), 'utf8');
 console.log(`diff: ${rows.length} difference(s) in ${compared} values -> data/source/links-diff.md`);
+
+// ---- days 27-34 (27 December - 3 January) come from their own sheet -------------
+await import('./add-extra-days.mjs');

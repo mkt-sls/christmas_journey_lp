@@ -10,16 +10,16 @@
 //   Also the pixels: the gradient's top colour is sampled at each line's first row of ink in a screenshot.
 // - ANCESTORS: no ancestor that clips (overflow != visible / clip-path / contain: paint) may cut the ink box.
 //
-// NUMBERS (every market x all 26 days x widths 360/390/768/1366/1920; --skip-ink / --numbers-only to run only this part):
+// NUMBERS (every market x all 34 days x widths 360/390/768/1366/1920; --skip-ink / --numbers-only to run only this part):
 // every token that contains a digit ("6 000 SEK", "60 %", "x25", "23 h 59", "26 Dec") must sit on ONE line:
 // the check walks each text node of the open card (+ route tags / chip / intro / how-it-works at that width), splits it on plain
 // whitespace (the only places the browser may break) and compares the client-rect top of every character of a token.
 // It also fails when a plain space is left inside a digit group or between a number and its currency/percent/word.
-// The route shows a 5-day window, so 6 dates (Dec 3,8,13,18,23,26) bring all 26 days on screen; every visible gift is opened
+// The route shows a 5-day window, so 6 dates (Dec 3,8,13,18,23,26) bring all 34 days on screen; every visible gift is opened
 // (missed, active and locked cards are all covered).
 //
 // FIT (T6e, --fit; widths 360/390/430/768/1024/1366/1920 unless --widths=; run ONE width per process on a small machine):
-// every market x all 26 days x width, mobile and desktop card. Per card: headline <= 2 lines, balance (shortest/longest line >= 60 %
+// every market x all 34 days x width, mobile and desktop card. Per card: headline <= 2 lines, balance (shortest/longest line >= 60 %
 // when 2 lines), font size >= HEADLINE_MIN, ink not clipped, button label on 1 line, day pill on 1 line and clear of the close
 // button, "type" label on 1 line, every text inside the card, rows: label and value do not overlap (and a wrapped row is listed).
 // A headline that needs > 2 lines even at the minimum size is listed as CANNOT FIT (texts are never shortened here).
@@ -281,11 +281,11 @@ async function numbersRun(browser, base) {
     for (const market of ALL_MARKETS) {
       const ctx = await browser.newContext({ viewport: { width, height: width <= 768 ? 844 : 900 }, deviceScaleFactor: 1 });
       const page = await ctx.newPage(); // one fresh page per market: 36 opened cards in one page crashed the renderer
-      // the route shows a window of a few days around today: step today through December until all 26 days have been on screen (missed, active or locked)
+      // the route shows a window of a few days around today: step today through December until all 34 days have been on screen (missed, active or locked)
       const seen = new Set();
       let d = 1;
-      for (let guard = 0; guard < 30 && seen.size < 26; guard++) {
-        const date = `2026-12-${String(d).padStart(2, '0')}`;
+      for (let guard = 0; guard < 40 && seen.size < 34; guard++) {
+        const date = new Date(Date.UTC(2026, 11, d)).toISOString().slice(0, 10);
         await page.goto(`${base}/?date=${date}&market=${market}`, { waitUntil: 'networkidle' });
         await page.waitForSelector('.gift--active[data-open]');
         await page.evaluate(() => document.fonts.ready);
@@ -295,7 +295,7 @@ async function numbersRun(browser, base) {
         const days = await page.evaluate(() => [...document.querySelectorAll(".gift[data-open]")].map((g) => +g.dataset.open));
         const fresh = days.filter((x) => !seen.has(x));
         days.forEach((x) => seen.add(x));
-        d = Math.min(26, Math.max(...seen) + Math.floor(days.length / 2) + 1);
+        d = Math.min(34, Math.max(...seen) + Math.floor(days.length / 2) + 1);
         for (const day of fresh) {
           await page.evaluate((d) => document.querySelector(`.gift[data-open="${d}"]`).click(), day);
           await page.waitForSelector('.card', { timeout: 8000 });
@@ -326,7 +326,7 @@ async function numbersRun(browser, base) {
           console.log(`FAIL ${width}px ${market} ${date}: ${[...new Set(probs)].slice(0, 6).join(' | ')}`);
         }
       }
-      if (seen.size < 26) { fails++; console.log(`FAIL ${width}px ${market}: only ${seen.size}/26 days reached`); }
+      if (seen.size < 34) { fails++; console.log(`FAIL ${width}px ${market}: only ${seen.size}/34 days reached`); }
       await ctx.close();
     }
     console.log(`numbers ${width}px done (cumulative: ${cards} cards, ${tokens} number tokens, ${fails} failing market/date runs)`);

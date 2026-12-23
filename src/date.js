@@ -23,8 +23,8 @@ export function parseNow(search = '', realNow = new Date(), allowOverride = true
 }
 
 /**
- * Campaign day number for a moment: 1 = 1 Dec, 7 = 7 Dec ... 26 = 26 Dec.
- * Before the campaign it is <= 0, after it is >= 27. Calendar-based (DST safe).
+ * Campaign day number for a moment: 1 = 1 Dec, 7 = 7 Dec ... 32 = 1 Jan, 34 = 3 Jan.
+ * Before the campaign it is <= 0, after it is > CAMPAIGN.days. Calendar-based (DST safe).
  */
 export function campaignDay(now, c = CAMPAIGN) {
   const local = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());

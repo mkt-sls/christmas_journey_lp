@@ -2,8 +2,8 @@
 //
 //   node scripts/check-texts.mjs --widths=390 [--markets=TR,RU] [--out=DIR] [--mobile] [--ended]
 //
-// Run ONE width per process on a small machine (about 6 minutes per width for 15 markets x 26 days).
-// For every market x day 1-26 x width it collects, from the rendered page and from the opened card (and the market menu):
+// Run ONE width per process on a small machine (about 6 minutes per width for 15 markets x 34 days).
+// For every market x day 1-34 x width it collects, from the rendered page and from the opened card (and the market menu):
 //   every element that owns visible text (header, intro, route labels / chips / countdown, how-it-works steps, footer,
 //   card: day pill, type, headline, game line, term rows, CTA button, T&C link, market menu rows ...)
 // and checks, per element, by numbers:
@@ -50,13 +50,13 @@ const ONLY = arg('markets')?.split(',');
 const OUT = arg('out') || process.cwd();
 // --mobile: phone emulation (touch, overlay scrollbars => no 15px gutter, DPR 3) for widths <= 768, like a real phone
 const MOBILE_EMU = args.includes('--mobile');
-// --ended: the campaign-over page (2026-11-20). One load per market at ?date=2026-12-28 (no active gift, no card): every
+// --ended: the campaign-over page (2026-11-20). One load per market at ?date=2027-01-05 (no active gift, no card): every
 // page text is checked as above, the "campaign ended" message under the intro title (.intro__ended) included; its size and
 // line count are printed per market, and a market where it is missing counts as a failure. On phones the dotted route
 // (.route-wrap, margin-top -20px) is painted over the bottom of that message box: rule route-over-text fails when the route
 // stroke comes closer than 0 px to a text line box of the message (a dot on the letters).
 const ENDED = args.includes('--ended');
-const ENDED_DATE = '2026-12-28';
+const ENDED_DATE = '2027-01-05';
 const ALL_MARKETS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'markets.json'), 'utf8')) // live markets only: disabled ones keep their card files
   .map((m) => m.id)
   .filter((m) => !ONLY || ONLY.includes(m));
@@ -330,8 +330,8 @@ async function main() {
         }
         const seen = new Set();
         let d = 1, first = true;
-        for (let guard = 0; guard < 30 && seen.size < 26; guard++) {
-          const date = `2026-12-${String(d).padStart(2, '0')}`;
+        for (let guard = 0; guard < 40 && seen.size < 34; guard++) {
+          const date = new Date(Date.UTC(2026, 11, d)).toISOString().slice(0, 10);
           await page.goto(`${base}/?date=${date}&market=${market}`, { waitUntil: 'networkidle' });
           await page.waitForSelector('.gift--active[data-open]');
           await page.evaluate(() => document.fonts.ready);
@@ -349,7 +349,7 @@ async function main() {
           const days = await page.evaluate(() => [...document.querySelectorAll('.gift[data-open]')].map((g) => +g.dataset.open));
           const fresh = days.filter((x) => !seen.has(x));
           days.forEach((x) => seen.add(x));
-          d = Math.min(26, Math.max(...seen) + Math.floor(days.length / 2) + 1);
+          d = Math.min(34, Math.max(...seen) + Math.floor(days.length / 2) + 1);
           for (const day of fresh) {
             await page.evaluate((x) => document.querySelector(`.gift[data-open="${x}"]`).click(), day);
             await page.waitForSelector('.card', { timeout: 8000 });
@@ -360,7 +360,7 @@ async function main() {
             await page.waitForSelector('.card', { state: 'detached', timeout: 8000 });
           }
         }
-        if (seen.size < 26) failures.push({ market, day: null, width, scope: 'run', selector: '', type: 'run', text: '', rule: 'days-missing', values: { reached: seen.size } });
+        if (seen.size < 34) failures.push({ market, day: null, width, scope: 'run', selector: '', type: 'run', text: '', rule: 'days-missing', values: { reached: seen.size } });
         await ctx.close();
       }
       console.log(`width ${width}px done: ${failures.length - before} failures, ${checked} text elements checked so far`);

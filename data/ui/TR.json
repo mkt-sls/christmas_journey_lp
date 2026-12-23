@@ -3,7 +3,7 @@
   "strings": {
     "brand": "Jackpot",
     "login": "Giriş yap",
-    "campaign_dates": "1–26 ARALIK · 26 HEDİYE",
+    "campaign_dates": "1 ARALIK – 3 OCAK · 34 HEDİYE",
     "campaign_title": "JACKPOT NOEL",
     "subtitle": "Noel Baba’yı karlı bir İngiliz köyünde takip et. Her gün yeni bir hediye açılır. Hediyeni aç ve bonusunu al.",
     "today": "BUGÜN",
@@ -17,7 +17,7 @@
     "unlocks_in": "{time} sonra açılır",
     "how_it_works": "Nasıl çalışır?",
     "step1_title": "Her gün ziyaret et",
-    "step1_body": "1–26 Aralık arasında her gün yeni bir konum açılır.",
+    "step1_body": "1 Aralık – 3 Ocak arasında her gün yeni bir konum açılır.",
     "step2_title": "Hediyeyi aç",
     "step2_body": "Bonusunu görmek için bugünün parlayan hediyesine dokun.",
     "step3_title": "Yatır ve al",
@@ -74,6 +74,14 @@
     "23": "Noel Baba’nın Kasası",
     "24": "Gizli Oda",
     "25": "Hediye Çuvalı",
-    "26": "Jackpot Sandığı"
+    "26": "Jackpot Sandığı",
+    "27": "Karlı Köprü",
+    "28": "Donmuş Göl",
+    "29": "Buz Fenerleri Sokağı",
+    "30": "Kış Kulübesi",
+    "31": "Havai Fişek Meydanı",
+    "32": "Yeni Yıl Kapısı",
+    "33": "Kar Tanesi Kafe",
+    "34": "Buzlu Liman"
   }
 }

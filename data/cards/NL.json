@@ -1458,6 +1458,454 @@
           "Volledige voorwaarden"
         ]
       }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "location": "Besneeuwde brug",
+      "type": "bonus",
+      "amount": {
+        "percent": 66,
+        "max": 600,
+        "currency": "EUR",
+        "text": "66% TOT 600 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 22,
+        "currency": "EUR",
+        "text": "Min. storting: 22 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 27 dec., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 27 · 27 DECEMBER",
+          "KERSTBONUS",
+          "66% TOT 600 €",
+          "Min. storting: 22 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 27 dec., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 27 · 27 DECEMBER",
+          "KERSTBONUS",
+          "66% TOT 600 €",
+          "Min. storting: 22 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 27 dec.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 27 · 27 DECEMBER",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 27 december",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 27 dec.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "location": "Bevroren meer",
+      "type": "bonus",
+      "amount": {
+        "percent": 70,
+        "max": 650,
+        "currency": "EUR",
+        "text": "70% TOT 650 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Min. storting: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 28 dec., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 28 · 28 DECEMBER",
+          "KERSTBONUS",
+          "70% TOT 650 €",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 28 dec., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 28 · 28 DECEMBER",
+          "KERSTBONUS",
+          "70% TOT 650 €",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 28 dec.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 28 · 28 DECEMBER",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 28 december",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 28 dec.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "location": "IJslantaarnlaan",
+      "type": "bonus",
+      "amount": {
+        "percent": 80,
+        "max": 500,
+        "currency": "EUR",
+        "text": "80% TOT 500 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 30,
+        "currency": "EUR",
+        "text": "Min. storting: 30 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 29 dec., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 29 · 29 DECEMBER",
+          "KERSTBONUS",
+          "80% TOT 500 €",
+          "Min. storting: 30 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 29 dec., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 29 · 29 DECEMBER",
+          "KERSTBONUS",
+          "80% TOT 500 €",
+          "Min. storting: 30 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 29 dec.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 29 · 29 DECEMBER",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 29 december",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 29 dec.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "location": "Winterhut",
+      "type": "freespins",
+      "amount": {
+        "spins": 117,
+        "text": "117 GRATIS SPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Min. storting: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 30 dec., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 30 · 30 DECEMBER",
+          "KERST GRATIS SPINS",
+          "117 GRATIS SPINS",
+          "in Big Bass Christmas – Frozen Lake",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 30 dec., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 30 · 30 DECEMBER",
+          "KERST GRATIS SPINS",
+          "117 GRATIS SPINS",
+          "in Big Bass Christmas – Frozen Lake",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 30 dec.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 30 · 30 DECEMBER",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 30 december",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 30 dec.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-31",
+      "location": "Vuurwerkplein",
+      "type": "bonus",
+      "amount": {
+        "percent": 90,
+        "max": 400,
+        "currency": "EUR",
+        "text": "90% TOT 400 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 35,
+        "currency": "EUR",
+        "text": "Min. storting: 35 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 31 dec., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 31 · 31 DECEMBER",
+          "KERSTBONUS",
+          "90% TOT 400 €",
+          "Min. storting: 35 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 31 dec., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 31 · 31 DECEMBER",
+          "KERSTBONUS",
+          "90% TOT 400 €",
+          "Min. storting: 35 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 31 dec.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 31 · 31 DECEMBER",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 31 december",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 31 dec.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-01",
+      "location": "Nieuwjaarspoort",
+      "type": "freespins",
+      "amount": {
+        "spins": 127,
+        "text": "127 GRATIS SPINS"
+      },
+      "game": "25 Cookies: Hit the Bonus",
+      "minDeposit": {
+        "value": 30,
+        "currency": "EUR",
+        "text": "Min. storting: 30 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 1 jan., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 32 · 1 JANUARI",
+          "KERST GRATIS SPINS",
+          "127 GRATIS SPINS",
+          "in 25 Cookies: Hit the Bonus",
+          "Min. storting: 30 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 1 jan., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 32 · 1 JANUARI",
+          "KERST GRATIS SPINS",
+          "127 GRATIS SPINS",
+          "in 25 Cookies: Hit the Bonus",
+          "Min. storting: 30 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 1 jan.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 32 · 1 JANUARI",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 1 januari",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 1 jan.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-02",
+      "location": "Sneeuwvlokcafé",
+      "type": "bonus",
+      "amount": {
+        "percent": 65,
+        "max": 650,
+        "currency": "EUR",
+        "text": "65% TOT 650 €"
+      },
+      "game": null,
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Min. storting: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 2 jan., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 33 · 2 JANUARI",
+          "KERSTBONUS",
+          "65% TOT 650 €",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 2 jan., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 33 · 2 JANUARI",
+          "KERSTBONUS",
+          "65% TOT 650 €",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 2 jan.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 33 · 2 JANUARI",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 2 januari",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 2 jan.",
+          "Volledige voorwaarden"
+        ]
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-03",
+      "location": "IJzige haven",
+      "type": "freespins",
+      "amount": {
+        "spins": 90,
+        "text": "90 GRATIS SPINS"
+      },
+      "game": "Big Bass Christmas – Frozen Lake",
+      "minDeposit": {
+        "value": 25,
+        "currency": "EUR",
+        "text": "Min. storting: 25 €"
+      },
+      "wagering": {
+        "multiplier": 25,
+        "text": "Inzetvereiste: x25"
+      },
+      "validUntil": {
+        "time": "23:59",
+        "text": "Geldig tot: 3 jan., 23:59"
+      },
+      "raw": {
+        "active": [
+          "DAG 34 · 3 JANUARI",
+          "KERST GRATIS SPINS",
+          "90 GRATIS SPINS",
+          "in Big Bass Christmas – Frozen Lake",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 3 jan., 23:59",
+          "STORTEN & CLAIMEN",
+          "Volledige voorwaarden"
+        ],
+        "expired": [
+          "DAG 34 · 3 JANUARI",
+          "KERST GRATIS SPINS",
+          "90 GRATIS SPINS",
+          "in Big Bass Christmas – Frozen Lake",
+          "Min. storting: 25 €",
+          "Inzetvereiste: x25",
+          "Geldig tot: 23:59, 3 jan.",
+          "Cadeau verlopen",
+          "Volledige voorwaarden"
+        ],
+        "locked": [
+          "DAG 34 · 3 JANUARI",
+          "VERRASSINGSCADEAU",
+          "Beschikbaar vanaf 3 januari",
+          "Kom morgen terug om je cadeau te ontgrendelen!",
+          "Vergrendeld · 3 jan.",
+          "Volledige voorwaarden"
+        ]
+      }
     }
   ]
 }
