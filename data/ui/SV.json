@@ -37,7 +37,9 @@
     "surprise_gift": "ÖVERRASKNINGSPRESENT",
     "opens_dec8": "Öppnas {date}",
     "come_back_tomorrow": "Kom tillbaka imorgon för att låsa upp presenten",
-    "campaign_ended": "JACKPOT JUL är slut. Tack för att du firade med oss!"
+    "ended_title": "Kampanjen är slut",
+    "ended_text": "Tack för att du firade med oss!",
+    "ended_cta": "Gå till Jackpot"
   },
   "extras": {
     "cta_primary": "Sätt in och hämta",

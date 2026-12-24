@@ -37,7 +37,9 @@
     "surprise_gift": "REGALO A SORPRESA",
     "opens_dec8": "Si apre l’{date}",
     "come_back_tomorrow": "Torna domani per sbloccare questo regalo",
-    "campaign_ended": "JACKPOT NATALE è terminato. Grazie per aver festeggiato con noi!"
+    "ended_title": "La promozione è terminata",
+    "ended_text": "Grazie per aver festeggiato con noi!",
+    "ended_cta": "Vai a Jackpot"
   },
   "extras": {
     "cta_primary": "Deposita e riscuoti",

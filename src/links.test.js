@@ -88,3 +88,15 @@ describe('every outbound link opens in the same tab (owner 2026-12-02)', () => {
     expect(html).not.toContain('target=');
   });
 });
+
+describe('final page (from 4 January)', () => {
+  it('every language has its texts and the button opens the homepage', async () => {
+    const { renderEnded } = await import('./render/ended.js');
+    const files = import.meta.glob('../data/ui/*.json', { import: 'default', eager: true });
+    expect(Object.keys(files).length).toBe(13);
+    for (const [name, { strings: ui }] of Object.entries(files)) {
+      for (const k of ['ended_title', 'ended_text', 'ended_cta']) expect(ui[k], `${name} ${k}`).toBeTruthy();
+      for (const layout of ['desktop', 'mobile']) expect(renderEnded({ ui, marketId: 'EN_GBP', layout }), name).toContain('href="https://jack-pot.cc/"');
+    }
+  });
+});

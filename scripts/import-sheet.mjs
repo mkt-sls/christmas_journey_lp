@@ -535,7 +535,7 @@ const { out: uiAll, timerRowSeen } = buildUi();
 // the client's PL card text ("Wróć jutro", "WPŁAĆ I ODBIERZ"); the card words are reused where the UI repeats them (step 3 =
 // card button, "Pełny regulamin", "NIESPODZIANKA", "Prezent wygasł"). Sample dates/time follow the sheet's Dec-7 samples so the
 // template step below turns them into {date} / {time} like every other language. Plural-free label forms where a number changes
-// ("Zebrane prezenty: 4"). "campaign_ended" and "step3_body" come from CAMPAIGN_ENDED / STEP3_BODY like every language.
+// ("Zebrane prezenty: 4"). "ended_*" and "step3_body" come from ENDED / STEP3_BODY like every language.
 const PL_UI = {
   strings: {
     brand: 'Jackpot',
@@ -746,7 +746,7 @@ for (const [k, l, from, to] of UI_DUP_PICKS) {
 }
 
 // Campaign title (key campaign_title: intro h1 + route aria-label). Owner 2026-12-02: "JACKPOT <Christmas>" in caps on every market.
-// The sheet still has the old journey names, so this table is written on every import (like CAMPAIGN_ENDED below). RO_MD (Moldova,
+// The sheet still has the old journey names, so this table is written on every import (like ENDED below). RO_MD (Moldova,
 // switched off) is not in it and keeps its old title.
 const CAMPAIGN_TITLE = {
   EN: 'JACKPOT CHRISTMAS',
@@ -769,37 +769,29 @@ for (const [l, t] of Object.entries(CAMPAIGN_TITLE)) {
 }
 log('OVERRIDE campaign_title written in ' + Object.keys(CAMPAIGN_TITLE).length + ' languages (owner 2026-12-02).');
 
-// "Campaign ended" message (key campaign_ended, shown under the intro title after 26 December). The sheet has no such row.
-// Translated by the agency on 2026-11-20 (owner: "tradu tu", we translate it ourselves). Each language uses the campaign
-// name of its own campaign_title (2026-12-02: JACKPOT <Christmas>, no journey wording) and the same informal "you" as the rest of its page. RU avoids a past-tense verb after
-// "ты" (it would force a gender: "путешествовал/а"), hence "Спасибо за компанию в пути!". FR_CA: OQLF, no space before "!".
-// Length matters on phones: the dotted route (.route-wrap, margin-top -20px) is painted over the bottom 20 px of the message
-// box, so the LAST line must be short and centred. A text that fits on one line, or whose last line is long, gets a route dot
-// on its first letters (measured 2026-11-20: "Julresan är slut. Tack för att du reste med oss!" on one line from 365 px,
-// -2.4 px). Check any new wording with: node scripts/check-texts.mjs --widths=<w> --mobile --ended (rule route-over-text).
-const CAMPAIGN_ENDED = {
-  EN: 'JACKPOT CHRISTMAS has ended. Thank you for celebrating with us!',
-  RU: 'Акция JACKPOT РОЖДЕСТВО завершена. Спасибо за праздник с нами!',
-  FR_CA: 'JACKPOT NOËL est terminé. Merci d’avoir célébré avec nous!',
-  DE: 'JACKPOT WEIHNACHTEN ist zu Ende. Danke, dass du mit uns gefeiert hast!',
-  BG: 'Акцията JACKPOT КОЛЕДА приключи. Благодарим ти за празника!',
-  NL: 'JACKPOT KERST is afgelopen. Bedankt dat je met ons hebt gevierd!',
-  RO_MD: 'Călătoria de Crăciun s-a încheiat. Îți mulțumim că ai călătorit cu noi!',
-  TR: 'JACKPOT NOEL sona erdi. Bizimle kutladığın için teşekkürler!',
-  NO: 'JACKPOT JUL er over. Takk for at du feiret med oss!',
-  IT: 'JACKPOT NATALE è terminato. Grazie per aver festeggiato con noi!',
-  DA: 'JACKPOT JUL er slut. Tak, fordi du fejrede jul med os!',
-  SV: 'JACKPOT JUL är slut. Tack för att du firade med oss!',
-  // PL: no past-tense verb after "ty" (it would force a gender: "podróżowałeś/aś"), same reason as RU
-  PL: 'Akcja JACKPOT ŚWIĘTA dobiegła końca. Dziękujemy za wspólne święta!',
+// Final page from 4 January (src/render/ended.js; owner 2026-12-24): keys ended_title, ended_text, ended_cta. The sheet has no such
+// rows, the agency wrote them (the thank-you line is the one of the former ended message, 2026-12-02). Same informal "you" as
+// the rest of each page. RU and PL avoid a past-tense verb after "you" (it would force a gender). FR_CA: OQLF, no space before "!".
+const ENDED = {
+  EN: ['The campaign has ended', 'Thank you for celebrating with us!', 'Go to Jackpot'],
+  RU: ['Акция завершена', 'Спасибо за праздник с нами!', 'Перейти в Jackpot'],
+  FR_CA: ['La campagne est terminée', 'Merci d’avoir célébré avec nous!', 'Aller à Jackpot'],
+  DE: ['Die Aktion ist zu Ende', 'Danke, dass du mit uns gefeiert hast!', 'Zu Jackpot'],
+  BG: ['Акцията приключи', 'Благодарим ти за празника!', 'Към Jackpot'],
+  NL: ['De actie is afgelopen', 'Bedankt dat je met ons hebt gevierd!', 'Naar Jackpot'],
+  RO_MD: ['Campania s-a încheiat', 'Îți mulțumim că ai călătorit cu noi!', 'Mergi la Jackpot'],
+  TR: ['Kampanya sona erdi', 'Bizimle kutladığın için teşekkürler!', 'Jackpot’a git'],
+  NO: ['Kampanjen er over', 'Takk for at du feiret med oss!', 'Gå til Jackpot'],
+  IT: ['La promozione è terminata', 'Grazie per aver festeggiato con noi!', 'Vai a Jackpot'],
+  DA: ['Kampagnen er slut', 'Tak, fordi du fejrede jul med os!', 'Gå til Jackpot'],
+  SV: ['Kampanjen är slut', 'Tack för att du firade med oss!', 'Gå till Jackpot'],
+  PL: ['Akcja dobiegła końca', 'Dziękujemy za wspólne święta!', 'Przejdź do Jackpot'],
 };
 for (const l of UI_LANGS) {
-  if (!CAMPAIGN_ENDED[l]) throw new Error('CAMPAIGN_ENDED missing for ' + l);
-  const sheetText = uiAll[l].strings.campaign_ended;
-  if (sheetText && sheetText !== CAMPAIGN_ENDED[l]) notes.push(`${l} campaign_ended: the sheet now has "${sheetText}"; the agency text "${CAMPAIGN_ENDED[l]}" is still used (change CAMPAIGN_ENDED in scripts/import-sheet.mjs to take the sheet text).`);
-  uiAll[l].strings.campaign_ended = CAMPAIGN_ENDED[l];
+  if (!ENDED[l]) throw new Error('ENDED missing for ' + l);
+  [uiAll[l].strings.ended_title, uiAll[l].strings.ended_text, uiAll[l].strings.ended_cta] = ENDED[l];
 }
-log('OVERRIDE campaign_ended written in ' + UI_LANGS.length + ' languages (agency translation, 2026-11-20).');
+log('Final page texts (ended_*) written in ' + UI_LANGS.length + ' languages (agency translation, 2026-12-24).');
 
 // Cards: parse EN_GBP first (reference), then everything else
 const rawByMarket = {};
@@ -1007,7 +999,7 @@ const missing = [];
 if (timerRowSeen) missing.push({ decided: true, text: 'Settled, not an open point (owner 2026-11-23): the page has one timer, the countdown chip "Unlocks in 14:32:08" on tomorrow’s gift, translated via the "Unlocks in" row; the empty Timer row needs nothing.' });
 else missing.push('The "Timer" row was not found in the UI ELEMENT tab.');
 missing.push({
-  text: `Settled, not an open point: there is no "campaign ended" message in the sheet. After 26 December the page shows one under the intro title (key campaign_ended). The agency translated it on 2026-11-20 (owner decision: we translate it ourselves); the script writes these texts on every import, the sheet is untouched: ${UI_LANGS.map((l) => `${l}: "${CAMPAIGN_ENDED[l]}"`).join('; ')}. If you want a different wording in any language, tell us.`,
+  text: `Settled, not an open point: the sheet has no texts for the final page shown from 4 January (keys ended_title, ended_text, ended_cta). The agency wrote them (2026-12-24); the script writes them on every import, the sheet is untouched: ${UI_LANGS.map((l) => `${l}: "${ENDED[l].join(' / ')}"`).join('; ')}. If you want a different wording in any language, tell us.`,
   decided: true,
 });
 missing.push({ decided: true, text: 'Settled, not an open point (owner 2026-11-23): the header Login button was removed.' });

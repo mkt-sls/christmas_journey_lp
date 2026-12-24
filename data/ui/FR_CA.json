@@ -37,7 +37,9 @@
     "surprise_gift": "CADEAU SURPRISE",
     "opens_dec8": "S’ouvre le {date}",
     "come_back_tomorrow": "Reviens demain pour débloquer ce cadeau",
-    "campaign_ended": "JACKPOT NOËL est terminé. Merci d’avoir célébré avec nous!"
+    "ended_title": "La campagne est terminée",
+    "ended_text": "Merci d’avoir célébré avec nous!",
+    "ended_cta": "Aller à Jackpot"
   },
   "extras": {
     "cta_primary": "Déposer et réclamer",

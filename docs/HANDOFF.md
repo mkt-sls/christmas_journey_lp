@@ -19,7 +19,17 @@ This file replaces the 2026-11-20 handoff. Older history: `git log`, `docs/PLAN.
 - Source: sheet `1ON55IolRa8Ym8N1VyO6zvn2F78qe25URucG7cybHTiI` gid 0, saved as `data/source/extra-days.csv`. `scripts/add-extra-days.mjs` builds the days (also run at the end of `import-links.mjs`).
 - Owner decisions: the bonus percent comes from the "Bonus (EUR)" column for every currency; the minimum deposits of this sheet are correct as they are (27 Dec: 25 CAD, 25 AUD, 95 PLN); the 8 location names are ours, translated by us.
 - Promo codes come from the links (FROZEN30, JAN2), not from the promo column (FRONZEN30, Jan2).
-- `ChristmasJourney.zip` was not rebuilt for this change.
+- `ChristmasJourney.zip` was not rebuilt for this change alone; see the final page section below.
+
+## Final page from 4 January (owner 2026-12-24)
+- Same behaviour and texts as Top Win's final page (`tw-xmas-journey-lp`, commit `cc7f466`), own design: variant B, picked by the owner from three drawn options. Text on the left, Santa rides off on the golden route, no gifts, no steps, no date line.
+- From local midnight of 4 January (`campaignOver()` in `src/date.js`) `main.js` renders `src/render/ended.js`. An open card is closed at that midnight. Styles: end of `src/styles/layout.css`.
+- Button: `links.logo` (https://jack-pot.cc/), same tab, no promo code. Tracking stub: `ended_cta_click`.
+- Texts `ended_title`, `ended_text`, `ended_cta`: table `ENDED` in `scripts/import-sheet.mjs`, our wording. They replace `campaign_ended`, which is gone.
+- Santa's place is an anchor of the drawn path: `ROUTE` in `ended.js` and `.ended__santa` in `layout.css` change together.
+- Check: `node scripts/check-ended.mjs` (15 markets x 10 window sizes, the live switch, a resize, a language change; 153/153 on 2026-12-24). The `--ended` options of `check-texts` and `check-label-centre` are removed. `route.js` still has the unused 'end' mode.
+- QA: `?date=2027-01-04`; live switch: `?date=2027-01-03T23:59:50`.
+- `ChristmasJourney.zip` for the client: build it from this commit with `node scripts/package.mjs`; it carries days 27-34 and this page. The promo-code guard of `package.mjs` skips the location names "Snowflake Café", "Frosty Harbour" and "Frostiger Hafen" (they contain the codes SNOWFLAKE, FROST and FROSTY).
 
 ## Working with the owner
 - Reply in Romanian, short and explicit. Explain in plain words with a concrete example from this page, and say what was
@@ -102,8 +112,6 @@ The 2026-11-19 / 11-20 table is in git history: `git show 93dd51c:docs/HANDOFF.m
   compared live that day (amounts of all currencies, promo codes, deposit links, games, wager): identical, and a SHA-256 hash of
   every row (header + 26 days) equals the live sheet. Below the table the sheet has a min-deposit conversion helper (EUR 22/25/28/
   30/35 per currency, PLN 100/110/125/135/155); the import ignores it (it reads only "<n> December" rows).
-- Known, not PL-specific: `check-texts --mobile --ended` at 320px flags the route dot 2.1px over the campaign-ended text in every market (EN_GBP, DE, PL alike); 360 and 390 pass.
-- Known check limit: `check-label-centre --ended` does not position-check past slots 1-2.
 - Nothing open for the owner. Next step: hand `ChristmasJourney.zip` to the client with the 3 PL points of `data/ISSUES.md` (owner does it).
 - 2026-11-26: zip rebuilt with Poland (915895 bytes, 15 markets; `npm test` 72/72; `?date=` and MDL checks ok). Root layout matches
   the template (index.html, status.json, image.jpg + favicons and assets). image.jpg is still EN_GBP on 5 December.

@@ -1,6 +1,6 @@
 // Numeric check: Santa's snowboard rests ON the dotted route that is actually visible on screen.
 //
-//   node scripts/check-santa.mjs            (all 28 dates x 390, 768, 1366, 1920; writes the QA sheets)
+//   node scripts/check-santa.mjs            (all 35 dates x 390, 768, 1366, 1920; writes the QA sheets)
 //   node scripts/check-santa.mjs --widths 390 --dates 2026-12-26
 //   node scripts/check-santa.mjs --sweep --fails-only   (desktop 1024-3840 every 32px + 1280/1440/1536/1600/1680, mobile
 //                                                        360-1023 every 32px + 1023; one load per date and layout, then the
@@ -57,7 +57,7 @@ const BOARD_PX = {
 
 const args = process.argv.slice(2);
 const arg = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
-const ALL_DATES = ['2026-11-25', ...Array.from({ length: 34 }, (_, i) => new Date(Date.UTC(2026, 11, i + 1)).toISOString().slice(0, 10)), '2027-01-05'];
+const ALL_DATES = ['2026-11-25', ...Array.from({ length: 34 }, (_, i) => new Date(Date.UTC(2026, 11, i + 1)).toISOString().slice(0, 10))]; // from 4 January there is no route (check-ended.mjs)
 const DATES = arg('--dates', ALL_DATES.join(',')).split(',');
 const SWEEP = args.includes('--sweep');
 const FAILS_ONLY = args.includes('--fails-only');
@@ -220,7 +220,7 @@ async function measure(page, boardPx) {
       add('.today-pill', 'pill');
       add('.label', 'label');
       // intro text: the line boxes of the text itself, not the full-width paragraph
-      document.querySelectorAll('.intro__eyebrow, .intro__title, .intro__sub, .intro__ended, .how__title').forEach((el) => {
+      document.querySelectorAll('.intro__eyebrow, .intro__title, .intro__sub, .how__title').forEach((el) => {
         const range = document.createRange();
         range.selectNodeContents(el);
         for (const r of range.getClientRects()) if (r.width && r.height) obstacles.push({ kind: 'intro', l: r.left, t: r.top, r: r.right, b: r.bottom });

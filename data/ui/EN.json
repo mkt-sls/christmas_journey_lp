@@ -37,7 +37,9 @@
     "surprise_gift": "SURPRISE GIFT",
     "opens_dec8": "Opens {date}",
     "come_back_tomorrow": "Come back tomorrow to unlock this gift",
-    "campaign_ended": "JACKPOT CHRISTMAS has ended. Thank you for celebrating with us!"
+    "ended_title": "The campaign has ended",
+    "ended_text": "Thank you for celebrating with us!",
+    "ended_cta": "Go to Jackpot"
   },
   "extras": {
     "cta_primary": "Deposit & Claim",

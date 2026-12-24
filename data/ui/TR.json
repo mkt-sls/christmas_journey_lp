@@ -37,7 +37,9 @@
     "surprise_gift": "SÜRPRİZ HEDİYE",
     "opens_dec8": "{date}’ta açılır",
     "come_back_tomorrow": "Hediyeyi açmak için yarın tekrar gel",
-    "campaign_ended": "JACKPOT NOEL sona erdi. Bizimle kutladığın için teşekkürler!"
+    "ended_title": "Kampanya sona erdi",
+    "ended_text": "Bizimle kutladığın için teşekkürler!",
+    "ended_cta": "Jackpot’a git"
   },
   "extras": {
     "cta_primary": "Yatır & al",

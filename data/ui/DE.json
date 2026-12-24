@@ -37,7 +37,9 @@
     "surprise_gift": "ÜBERRASCHUNGSGESCHENK",
     "opens_dec8": "Öffnet am {date}",
     "come_back_tomorrow": "Komm morgen zurück, um dieses Geschenk freizuschalten",
-    "campaign_ended": "JACKPOT WEIHNACHTEN ist zu Ende. Danke, dass du mit uns gefeiert hast!"
+    "ended_title": "Die Aktion ist zu Ende",
+    "ended_text": "Danke, dass du mit uns gefeiert hast!",
+    "ended_cta": "Zu Jackpot"
   },
   "extras": {
     "cta_primary": "Einzahlen & sichern",

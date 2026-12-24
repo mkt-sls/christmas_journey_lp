@@ -68,10 +68,13 @@ for (const f of walk(DIST)) {
 const CODES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/links.json'), 'utf8')).map((l) => l.promo);
 // SNOWY ("snowy English village") and FREEZE (Object.freeze) are ordinary words too.
 const COPY_WORDS = new Set(['DECEMBER', 'HOLIDAY', 'SNOWY', 'FREEZE']);
+// Location names of days 33 and 34 contain FROST, FROSTY and SNOWFLAKE: only these exact names are taken out before the search, so the
+// three codes are still caught anywhere else.
+const COPY_NAMES = /snowflake café|frosty harbour|frostiger hafen/g;
 const NEEDLES = ['promocode', 'track.jack-pot.io', 'gambleaware', ...CODES.filter((c) => !COPY_WORDS.has(c))];
 for (const f of walk(DIST)) {
   if (/.(webp|png|jpg|woff2)$/i.test(f)) continue;
-  const text = fs.readFileSync(f, 'utf8').toLowerCase();
+  const text = fs.readFileSync(f, 'utf8').toLowerCase().replace(COPY_NAMES, '');
   for (const n of NEEDLES) if (text.includes(n.toLowerCase())) throw new Error(`plaintext '${n}' found in the client build: ${path.relative(DIST, f)}`);
 }
 // disabled markets must not ship (Moldova, owner 2026-11-26: "si in arhiva sa nu fie"): no MDL card data, no Romanian

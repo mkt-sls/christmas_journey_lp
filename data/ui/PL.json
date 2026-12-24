@@ -37,7 +37,9 @@
     "surprise_gift": "NIESPODZIANKA",
     "opens_dec8": "Otwarcie {date}",
     "come_back_tomorrow": "Wróć jutro, aby odblokować ten prezent",
-    "campaign_ended": "Akcja JACKPOT ŚWIĘTA dobiegła końca. Dziękujemy za wspólne święta!"
+    "ended_title": "Akcja dobiegła końca",
+    "ended_text": "Dziękujemy za wspólne święta!",
+    "ended_cta": "Przejdź do Jackpot"
   },
   "extras": {
     "cta_primary": "Wpłać i odbierz",

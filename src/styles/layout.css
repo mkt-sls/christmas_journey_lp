@@ -104,18 +104,6 @@
   line-height: 1.5;
 }
 
-.intro__ended {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 10px 18px;
-  border: 1px solid var(--gold);
-  border-radius: var(--r-pill);
-  background: rgba(21, 22, 36, 0.9);
-  color: var(--gold);
-  font-size: 13px;
-  font-weight: 700;
-}
-
 .route-wrap {
   position: relative;
   height: calc(var(--stage-h) + var(--stage-pad, 0px) + var(--stage-pad-b, 0px));
@@ -274,11 +262,6 @@
   line-height: 1.4;
 }
 
-.page[data-layout='desktop'] .intro__ended {
-  pointer-events: auto;
-  font-size: 14px;
-}
-
 .page[data-layout='desktop'] .route-wrap {
   margin-top: 0;
 }
@@ -337,4 +320,157 @@
   .page[data-layout='desktop']:has([data-santa-first]) .intro__sub {
     max-width: min(600px, calc(100% - 48px));
   }
+}
+
+/* ================= final page (src/render/ended.js), from 4 January ================= */
+.page[data-ended] {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh / var(--z, 1));
+  overflow: clip; /* on short, wide windows the route runs out under the page end */
+}
+.page[data-ended] main {
+  display: flex;
+  flex: 1;
+}
+.page[data-ended]::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+}
+.page[data-layout='mobile'][data-ended]::before {
+  width: auto;
+  height: auto;
+  transform: none;
+  background: linear-gradient(rgba(15, 18, 29, 0) 70%, var(--bg)), url('/assets/landscape-mobile@2x.webp') center bottom / cover no-repeat;
+}
+.page[data-layout='desktop'][data-ended]::before {
+  background:
+    linear-gradient(var(--bg) 8%, rgba(15, 18, 29, 0) 38%, rgba(15, 18, 29, 0) 74%, var(--bg) 98%),
+    url('/assets/landscape-desktop@2x.webp') center bottom / cover no-repeat;
+}
+.page[data-ended] .legal {
+  width: 100%;
+  margin-top: 0;
+  padding-bottom: 22px;
+}
+
+.ended {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: 36px 24px 0;
+}
+.ended__text {
+  position: relative;
+  z-index: 1;
+}
+.ended__campaign {
+  color: #fff;
+  font-size: min(43px, 11vw); /* 320px phones: the longest word (WEIHNACHTEN) still fits on its line */
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  text-shadow: 0 0 40px rgba(255, 204, 41, 0.25);
+}
+/* gradient on an inline span with vertical padding, so accents (Ś, Ë) are not cut: see .card__amount-text */
+.ended__gold {
+  padding-block: 0.25em;
+  background: linear-gradient(180deg, var(--gold-pale), var(--gold) 50%, #f2a900);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.ended__title {
+  margin-top: 18px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.ended__thanks {
+  margin-top: 6px;
+  color: var(--text-soft);
+  font-size: 16px;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.ended .ended__cta { /* two classes: .btn-primary (components.css, loaded later) sets width 100% */
+  display: inline-flex;
+  width: auto;
+  min-width: 240px;
+  min-height: 56px;
+  margin-top: 24px;
+  padding: 0 32px;
+  font-size: 19px; /* large bold text: white on the brand blue passes AA (3:1) */
+}
+
+/* the route box keeps the proportions of the drawing, so Santa stays on the line at every width */
+.ended__ride {
+  position: relative;
+  flex: none;
+  aspect-ratio: 390 / 270;
+  margin: auto -24px;
+}
+.ended__ride svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 0 5px rgba(255, 204, 41, 0.7));
+}
+/* left/top = the anchor of the path; 45% / 88.2% = the middle of the board's underside in the art (198,288.5 of 440x327) */
+.ended__santa {
+  position: absolute;
+  left: calc(100% * 208 / 390);
+  top: calc(100% * 192 / 270);
+  width: 69%;
+  max-width: none;
+  height: auto;
+  transform: translate(-45%, -88.2%);
+  filter: drop-shadow(0 0 13px rgba(255, 231, 163, 0.55));
+}
+
+.page[data-layout='desktop'] .ended {
+  justify-content: center;
+  padding: 0 clamp(24px, 10.42vw, 200px) 40px;
+}
+.page[data-layout='desktop'] .ended__text {
+  width: 54%;
+}
+.page[data-layout='desktop'] .ended__campaign {
+  font-size: clamp(60px, 6.1vw, 96px);
+}
+.page[data-layout='desktop'] .ended__title {
+  margin-top: 22px;
+  font-size: 34px;
+}
+.page[data-layout='desktop'] .ended__thanks {
+  margin-top: 8px;
+  font-size: 19px;
+}
+.page[data-layout='desktop'] .ended .ended__cta {
+  margin-top: 30px;
+}
+.page[data-layout='desktop'] .ended__ride {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 1440 / 760;
+  margin: 0;
+  transform: translateY(-50%);
+}
+.page[data-layout='desktop'] .ended__santa {
+  left: calc(100% * 1085 / 1440);
+  top: calc(100% * 512 / 760);
+  width: clamp(300px, 30.6vw, 440px); /* 440 = the art's own width */
 }

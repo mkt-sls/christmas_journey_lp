@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  campaignDay, dayState, formatCountdown, nextUnlock, parseNow, relativeKey, secondsUntil, visibleDays, windowStart,
+  campaignDay, campaignOver, dayState, formatCountdown, nextUnlock, parseNow, relativeKey, secondsUntil, visibleDays, windowStart,
 } from './date.js';
 import { marketFromLanguages } from './market.js';
 import { fill, longDate, shortDate } from './i18n.js';
@@ -161,5 +161,17 @@ describe('date formatting matches the sheet samples (Dec 7 2026)', () => {
   it('fills templates', () => {
     expect(fill('TOMORROW · {date}', { date: 'DEC 8' })).toBe('TOMORROW · DEC 8');
     expect(fill('Unlocks in {time}', { time: '01:02:03' })).toBe('Unlocks in 01:02:03');
+  });
+});
+
+describe('campaign over (final page)', () => {
+  const over = (q) => campaignOver(campaignDay(parseNow(`?date=${q}`)));
+  it('starts at local midnight of 4 January', () => {
+    expect(over('2027-01-03T23:59:59')).toBe(false);
+    expect(over('2027-01-04T00:00:00')).toBe(true);
+    expect(over('2027-02-01')).toBe(true);
+  });
+  it('is off before and during the campaign', () => {
+    for (const day of ['2026-11-25', '2026-12-01', '2026-12-31', '2027-01-01']) expect(over(day), day).toBe(false);
   });
 });

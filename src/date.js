@@ -32,6 +32,11 @@ export function campaignDay(now, c = CAMPAIGN) {
   return Math.round((local - start) / DAY_MS) + 1;
 }
 
+/** True once the last gift day has passed (from 4 January, local time): the page shows render/ended.js. */
+export function campaignOver(today, c = CAMPAIGN) {
+  return today > c.days;
+}
+
 /** 'missed' | 'active' | 'locked' for a day, given today's campaign day number. */
 export function dayState(day, today) {
   if (day < today) return 'missed';

@@ -37,7 +37,9 @@
     "surprise_gift": "CADOU-SURPRIZĂ",
     "opens_dec8": "Se deschide pe {date}",
     "come_back_tomorrow": "Revino mâine pentru a debloca acest cadou",
-    "campaign_ended": "Călătoria de Crăciun s-a încheiat. Îți mulțumim că ai călătorit cu noi!"
+    "ended_title": "Campania s-a încheiat",
+    "ended_text": "Îți mulțumim că ai călătorit cu noi!",
+    "ended_cta": "Mergi la Jackpot"
   },
   "extras": {
     "cta_primary": "Depune și revendică",

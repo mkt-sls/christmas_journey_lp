@@ -6,10 +6,11 @@ import './styles/components.css';
 import './styles/anim.css';
 
 import { CAMPAIGN } from './config.js';
-import { campaignDay, parseNow } from './date.js';
+import { campaignDay, campaignOver, parseNow } from './date.js';
 import { loadMarketData } from './i18n.js';
 import { getMarket, htmlLangFor, resolveMarket, saveMarket } from './market.js';
 import { renderCard } from './render/card.js';
+import { renderEnded } from './render/ended.js';
 import { bindMarketMenu, renderHeader } from './render/header.js';
 import { renderHowItWorks } from './render/howItWorks.js';
 import { renderIntro } from './render/intro.js';
@@ -90,7 +91,7 @@ function render() {
   const l = layout();
   const n = now();
   state.today = campaignDay(n);
-  const over = state.today > CAMPAIGN.days;
+  const over = campaignOver(state.today);
   const ctx = {
     layout: l,
     ui: state.ui,
@@ -100,17 +101,19 @@ function render() {
     cards: state.cards,
     today: state.today,
     now: n,
-    over,
   };
-  app.innerHTML = `
-  <div class="page" data-layout="${l}">
-    ${renderHeader(ctx)}
-    <main>
+  const content = over
+    ? renderEnded(ctx)
+    : `
       <div class="hero">
         ${renderIntro(ctx)}
         ${renderRoute(ctx)}
       </div>
-      ${renderHowItWorks(ctx)}
+      ${renderHowItWorks(ctx)}`;
+  app.innerHTML = `
+  <div class="page" data-layout="${l}"${over ? ' data-ended' : ''}>
+    ${renderHeader(ctx)}
+    <main>${content}
     </main>
     ${renderLegal(ctx)}
   </div>`;
@@ -159,6 +162,7 @@ async function openCard(day) {
       opening = false;
     }
   }
+  if (campaignOver(state.today)) return; // midnight passed during the opening animation
   openOverlay({
     html,
     layout: l,
@@ -181,6 +185,7 @@ document.addEventListener('click', (e) => {
   const data = { day: Number(a.dataset.day), market: state.market?.id };
   if (a.dataset.track === 'deposit_click') track('deposit_click', data);
   if (a.dataset.track === 'terms_click') track('terms_click', data);
+  if (a.dataset.track === 'ended_cta_click') track('ended_cta_click', { market: state.market?.id });
 });
 
 initAmbient();
@@ -195,6 +200,7 @@ setInterval(() => {
   if (!state.market) return;
   const n = now();
   if (campaignDay(n) !== state.today) {
+    if (campaignOver(campaignDay(n))) closeOverlay(false); // an open card has expired and its gift is gone from the page
     render();
     return;
   }

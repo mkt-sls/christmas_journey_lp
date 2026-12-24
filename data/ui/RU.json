@@ -37,7 +37,9 @@
     "surprise_gift": "ПОДАРОК-СЮРПРИЗ",
     "opens_dec8": "Откроется {date}",
     "come_back_tomorrow": "Возвращайся завтра, чтобы открыть подарок",
-    "campaign_ended": "Акция JACKPOT РОЖДЕСТВО завершена. Спасибо за праздник с нами!"
+    "ended_title": "Акция завершена",
+    "ended_text": "Спасибо за праздник с нами!",
+    "ended_cta": "Перейти в Jackpot"
   },
   "extras": {
     "cta_primary": "Пополнить и забрать",

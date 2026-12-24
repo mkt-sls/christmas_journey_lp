@@ -37,7 +37,9 @@
     "surprise_gift": "VERRASSINGSCADEAU",
     "opens_dec8": "Opent op {date}",
     "come_back_tomorrow": "Kom morgen terug om dit cadeau te ontgrendelen",
-    "campaign_ended": "JACKPOT KERST is afgelopen. Bedankt dat je met ons hebt gevierd!"
+    "ended_title": "De actie is afgelopen",
+    "ended_text": "Bedankt dat je met ons hebt gevierd!",
+    "ended_cta": "Naar Jackpot"
   },
   "extras": {
     "cta_primary": "Storten & claimen",
